@@ -1233,5 +1233,69 @@
         "posted_at": "2027-01-01T06:20:41+01:00"
       }
     ]
+  },
+  {
+    "id": "nye26-028",
+    "title": "Vehicles on fire on Erna-Samuel-Straße in Moabit",
+    "summary": "A Tagesspiegel photo from the New Year night shows burning vehicles on Erna-Samuel-Straße in Moabit. No time, cause or casualty details were reported.",
+    "category": "vehicle_fire",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2027-01-01T00:00:00+01:00",
+    "time_precision": "night",
+    "location": {
+      "label": "Erna-Samuel-Straße, Moabit",
+      "district": "Mitte",
+      "lat": 52.529,
+      "lng": 13.34,
+      "precision": "district"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Tagesspiegel (first balance, photo caption)",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/gesellschaft/panorama/200-festnahmen-in-berlin-pyro-angriffe-auf-sicherheitskrafte-so-lief-die-silvesternacht-in-deutschland--eine-erste-bilanz-16472270.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T07:43:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-029",
+    "title": "Car on fire on Reichenberger Straße in Kreuzberg",
+    "summary": "A Tagesspiegel photo from the New Year night shows the fire brigade putting out a burning car on Reichenberger Straße in Kreuzberg. No time, cause or casualty details were reported.",
+    "category": "vehicle_fire",
+    "severity": 1,
+    "status": "confirmed",
+    "time": "2027-01-01T00:00:00+01:00",
+    "time_precision": "night",
+    "location": {
+      "label": "Reichenberger Straße, Kreuzberg",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.4975,
+      "lng": 13.43,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Tagesspiegel (first balance, photo caption)",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/gesellschaft/panorama/200-festnahmen-in-berlin-pyro-angriffe-auf-sicherheitskrafte-so-lief-die-silvesternacht-in-deutschland--eine-erste-bilanz-16472270.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T07:43:00+01:00"
+      }
+    ]
   }
 ]
