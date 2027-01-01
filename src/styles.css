@@ -283,13 +283,22 @@ a:hover { text-decoration: underline; }
   background: rgba(8, 11, 13, 0.94);
   border: 1px solid var(--line-strong);
   padding: 10px 12px 12px;
+  max-height: calc(100% - 24px);
+  overflow: auto;
 }
 .detail header, .modal header, .feed-head {
   display: flex;
   align-items: center;
   gap: 8px;
 }
-.detail header { justify-content: space-between; }
+.detail header {
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: rgba(8, 11, 13, 0.96);
+  padding-bottom: 4px;
+}
 .detail h3 { margin: 8px 0 6px; font-size: 15px; font-weight: 500; }
 .detail-loc { margin: 0; }
 .detail-loc span { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
@@ -302,7 +311,7 @@ a:hover { text-decoration: underline; }
 }
 .detail dt { color: var(--muted); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; }
 .detail dd { margin: 2px 0 0; }
-.summary { margin: 0 0 8px; line-height: 1.45; color: #c5d0d6; }
+.summary { margin: 0 0 8px; line-height: 1.45; color: #c5d0d6; overflow-wrap: anywhere; }
 .unconfirmed-note {
   margin: 0 0 8px;
   padding: 6px 8px;

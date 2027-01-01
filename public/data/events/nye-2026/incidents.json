@@ -2,7 +2,7 @@
   {
     "id": "nye26-002",
     "title": "Two arrests and fireworks thrown at \"Gen Z regelt\" demonstration",
-    "summary": "During the \"Gen Z regelt\" demonstration, which marched from Frankfurter Tor through Friedrichshain, police arrested two people at about 19:30 and reported that fireworks were thrown. Police later described the march as having passed without notable incidents.",
+    "summary": "During the \"Gen Z regelt\" demonstration, which marched from Frankfurter Tor through Friedrichshain, police arrested two people at about 19:30 and reported that fireworks were thrown. Police later described the march as having passed without notable incidents. The name \"Gen Z regelt\" is quoted from the rbb24 Silvester-Ticker, author not named, 31 Dec 2026, 21:54 CET, https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html.",
     "category": "arrest",
     "severity": 2,
     "status": "confirmed",
@@ -678,28 +678,28 @@
         "posted_at": "2027-01-01T01:35:00+01:00"
       },
       {
-        "name": "Reporter on X",
+        "name": "Reporter Axel Lier on X",
         "type": "media",
         "url": "https://x.com/Reporter_Flash/status/2138799266847994121",
         "has_video": true,
         "posted_at": "2027-01-01T01:47:36+01:00"
       },
       {
-        "name": "Reporter on X",
+        "name": "Reporter Axel Lier on X",
         "type": "media",
         "url": "https://x.com/Reporter_Flash/status/2138800338601750968",
         "has_video": true,
         "posted_at": "2027-01-01T01:51:52+01:00"
       },
       {
-        "name": "Reporter on X",
+        "name": "Reporter Axel Lier on X",
         "type": "media",
         "url": "https://x.com/Reporter_Flash/status/2138800688754999637",
         "has_video": true,
         "posted_at": "2027-01-01T01:53:15+01:00"
       },
       {
-        "name": "Reporter on X",
+        "name": "Reporter Axel Lier on X",
         "type": "media",
         "url": "https://x.com/Reporter_Flash/status/2138801268768547046",
         "has_video": true,
@@ -816,7 +816,7 @@
   {
     "id": "nye26-017",
     "title": "Riot-like disturbances and arrests around Brunnenstraße",
-    "summary": "An rbb reporter observed several arrests during riot-like disturbances (\"Ausschreitungen\") around Brunnenstraße in Mitte, with a large police presence. Details of what happened were not reported.",
+    "summary": "An rbb reporter observed several arrests during riot-like disturbances (\"Ausschreitungen\") around Brunnenstraße in Mitte, with a large police presence. Details of what happened were not reported. The word \"Ausschreitungen\" is quoted from the rbb24 Silvester-Ticker, rbb reporter not named, 1 Jan 2027, 00:48 CET, https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html.",
     "category": "arrest",
     "severity": 3,
     "status": "confirmed",
@@ -855,7 +855,7 @@
   {
     "id": "nye26-020",
     "title": "Speed camera blown up in Kreuzberg (unconfirmed)",
-    "summary": "A viral X video posted at 01:44 shows a speed camera being blown up. A news-video account reposted it at 01:57 and placed it in Kreuzberg. Unconfirmed: no official or media report yet, and the exact street is not given.",
+    "summary": "A viral X video posted at 01:44 shows a speed camera being blown up. NewsFokus, no separate author named, reposted it at 01:57 on 1 Jan 2027, captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\" (https://x.com/NewsFokus/status/2138801844193259580). Unconfirmed: no official or media report yet, and the exact street is not given.",
     "category": "property_damage",
     "severity": 2,
     "status": "unconfirmed",

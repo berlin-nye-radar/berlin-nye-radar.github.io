@@ -2,7 +2,7 @@
 
 Bird's-eye map of incidents from Berlin's New Year's Eve. The current event is Silvester 2026/27. The app is a static replay of one night, and the same code can carry later years.
 
-The record stores links and short neutral summaries. It does not re-host posts, articles, photos, or videos.
+The record stores links, short summaries, and short attributed quotes. It does not re-host posts, articles, photos, or videos.
 
 ## Confirmed and unconfirmed
 
@@ -55,7 +55,11 @@ npm run preview
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 - Map tiles and style from [OpenFreeMap](https://openfreemap.org), © [OpenMapTiles](https://www.openmaptiles.org/)
 - Berlin district boundaries from the official ALKIS dataset, simplified. License: [dl-de-zero-2.0](https://www.govdata.de/dl-de/zero-2-0)
-- Incident sources are linked from the map and are not reproduced here
+- Incident sources are linked from the map. Short quotes are attributed in the notes and in the incident summaries.
+
+## Sources & attribution
+
+Quoted text, headlines, and linked media belong to their original publishers and authors. They are quoted for reference and reporting, with links to the originals. They are not covered by the MIT license, which covers the code only. Rights holders can ask for removal by opening a GitHub issue.
 
 ## Disclaimer
 
@@ -63,4 +67,4 @@ Locations may be approximate. District-only reports are drawn as a wide circle, 
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT, for the code only. See [LICENSE](LICENSE). Quoted reporting and linked media stay with their original publishers and authors.
