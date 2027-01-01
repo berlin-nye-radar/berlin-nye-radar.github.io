@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/michaelwond/berlin-nye-tracker/schemas/incidents.schema.json",
+  "$id": "https://github.com/berlin-nye-radar/berlin-nye-radar.github.io/schemas/incidents.schema.json",
   "title": "Berlin NYE incidents",
   "description": "Curated incident list for one event. The app validates the same rules with Zod in src/schema.ts.",
   "type": "array",

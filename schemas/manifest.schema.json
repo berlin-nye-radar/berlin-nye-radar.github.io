@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/michaelwond/berlin-nye-tracker/schemas/manifest.schema.json",
+  "$id": "https://github.com/berlin-nye-radar/berlin-nye-radar.github.io/schemas/manifest.schema.json",
   "title": "Berlin NYE event manifest",
   "type": "object",
   "additionalProperties": false,
