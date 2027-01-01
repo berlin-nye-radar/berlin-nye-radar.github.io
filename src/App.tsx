@@ -555,6 +555,22 @@ export function App() {
                 </li>
               ))}
             </ul>
+            <h3>Credits</h3>
+            <p>
+              Map data ©{" "}
+              <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
+                OpenStreetMap
+              </a>{" "}
+              contributors. Tiles and the dark style come from{" "}
+              <a href="https://openfreemap.org" target="_blank" rel="noreferrer">
+                OpenFreeMap
+              </a>
+              , ©{" "}
+              <a href="https://www.openmaptiles.org/" target="_blank" rel="noreferrer">
+                OpenMapTiles
+              </a>
+              . District boundaries are the official Berlin ALKIS data, simplified, under dl-de-zero-2.0.
+            </p>
             <p className="section-note">Record compiled {formatBerlinTime(dataset.summary.as_of, true)} CET.</p>
           </div>
         </div>

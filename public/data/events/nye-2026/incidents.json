@@ -678,7 +678,7 @@
     "posted_at": "2027-01-01T01:35:00+01:00"
    },
    {
-    "name": "Reporter Axel Lier on X",
+    "name": "Reporter on X",
     "type": "media",
     "url": "https://x.com/Reporter_Flash/status/2138799266847994121",
     "has_video": true,
@@ -825,7 +825,7 @@
  {
   "id": "nye26-020",
   "title": "Speed camera blown up in Kreuzberg (unconfirmed)",
-  "summary": "A viral X video (posted 01:44, ~73K views) shows a speed camera being blown up; a news-video account reposted it at 01:57 captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\". Unconfirmed: no official or media report yet, and the exact street is not given.",
+  "summary": "A viral X video posted at 01:44 shows a speed camera being blown up. A news-video account reposted it at 01:57 and placed it in Kreuzberg. Unconfirmed: no official or media report yet, and the exact street is not given.",
   "category": "property_damage",
   "severity": 2,
   "status": "unconfirmed",
