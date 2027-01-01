@@ -1201,5 +1201,37 @@
         "posted_at": "2027-01-01T03:12:48+01:00"
       }
     ]
+  },
+  {
+    "id": "nye26-027",
+    "title": "Man pushed against M13 tram at S+U Frankfurter Allee dies",
+    "summary": "At the S+U Frankfurter Allee tram stop, a man was allegedly pushed against an M13 tram heading to Warschauer Straße, dragged several metres and hit his head on the track bed; he died at the scene despite resuscitation by nearby fire brigade crews. Police said the driver initially did not notice and was stopped shortly afterwards; the traffic accident unit of Direktion 2 is investigating.",
+    "category": "assault",
+    "severity": 5,
+    "status": "confirmed",
+    "time": "2027-01-01T03:15:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Tram stop S+U Frankfurter Allee, Friedrichshain",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.5137,
+      "lng": 13.474,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 1,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin",
+        "type": "official",
+        "url": "https://x.com/polizeiberlin/status/2138867987788533941",
+        "has_video": false,
+        "posted_at": "2027-01-01T06:20:41+01:00"
+      }
+    ]
   }
 ]

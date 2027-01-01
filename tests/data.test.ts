@@ -17,8 +17,8 @@ describe("live event data", () => {
   const summary = summarySchema.parse(readJson("public/data/events/nye-2026/summary.json"));
 
   it("keeps the published 03:37 counts", () => {
-    expect(incidents).toHaveLength(25);
-    expect(incidents.filter((incident) => incident.status === "confirmed")).toHaveLength(22);
+    expect(incidents).toHaveLength(26);
+    expect(incidents.filter((incident) => incident.status === "confirmed")).toHaveLength(23);
     expect(incidents.filter((incident) => incident.status === "unconfirmed")).toHaveLength(3);
   });
 
