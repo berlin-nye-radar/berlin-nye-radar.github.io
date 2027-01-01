@@ -23,7 +23,7 @@ Read entry by entry: rbb24 ticker, Berliner Zeitung ticker, Tagesspiegel liveblo
 
 ## X, broad search
 Searched Berlin combined with Silvester, NYE, Böller, Feuerwerk, Rakete, Polizei, Feuerwehr, Brand, brennt, Angriff, verletzt, Festnahmen, Randale, Ausschreitungen, in German and English, plus district and hotspot names (Sonnenallee, Hermannplatz, Kottbusser Tor, Alexanderplatz, Gropiusstadt, Wedding, Brunnenstraße, Frankfurter Allee, Warschauer Straße, Märkisches Viertel, Hellersdorf, Spandau, Marzahn, Kreuzberg, and others), including video-only searches.
-- Added unconfirmed nye26-020: speed camera blown up in Kreuzberg, X video account, posted 01:57. District-level only.
+- Added unconfirmed nye26-020: speed camera blown up in Kreuzberg. The first source is the original viral X post at 01:44; a news-video account reposted it at 01:57. District-level only. The incident time is about 01:40.
 - Attached to unconfirmed nye26-019 (Sonnenallee 21 balcony fire): videos from Junge Freiheit on X (balcony fire in Neukölln, Sonnenallee) and RadioGenoa (house fire on Sonnenallee). Neither gives the house number, so they may be the same fire but that is not certain.
 - Attached to nye26-008: Berliner Zeitung reporter video of the clashes at the Rigaer demonstration.
 - Not included:

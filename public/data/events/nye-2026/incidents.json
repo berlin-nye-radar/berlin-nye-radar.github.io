@@ -825,11 +825,11 @@
  {
   "id": "nye26-020",
   "title": "Speed camera blown up in Kreuzberg (unconfirmed)",
-  "summary": "An X video account posted a clip captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\" (a speed camera is blown up), at 01:57. Unconfirmed: only this social post was found, with no street, no official or media report, and the clip's date could not be checked independently.",
+  "summary": "A viral X video (posted 01:44, ~73K views) shows a speed camera being blown up; a news-video account reposted it at 01:57 captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\". Unconfirmed: no official or media report yet, and the exact street is not given.",
   "category": "property_damage",
   "severity": 2,
   "status": "unconfirmed",
-  "time": "2027-01-01T01:57:00+01:00",
+  "time": "2027-01-01T01:40:00+01:00",
   "time_precision": "approx",
   "location": {
    "label": "Kreuzberg (no street given)",
@@ -845,6 +845,13 @@
    "arrests": 0
   },
   "sources": [
+   {
+    "name": "X user video (original viral post, ~73K views)",
+    "type": "social",
+    "url": "https://x.com/boersenbelfort/status/2138798516503822498",
+    "has_video": true,
+    "posted_at": "2027-01-01T01:44:37+01:00"
+   },
    {
     "name": "X video account",
     "type": "social",
