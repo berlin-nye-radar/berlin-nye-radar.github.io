@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Map as MapLibreMap } from "maplibre-gl";
 import { MapCanvas, flyHome } from "./MapCanvas";
+import { isIncidentVisibleAt, matchesIncidentFilters } from "./filter";
 import { loadDataset, type Dataset } from "./load";
 import { CATEGORIES, type Category, type Incident } from "./schema";
 import {
@@ -38,7 +39,6 @@ export function App() {
   const [sheetOpen, setSheetOpen] = useState(false);
   const [timelineOpen, setTimelineOpen] = useState(false);
   const [map, setMap] = useState<MapLibreMap | null>(null);
-  const [pulseIds, setPulseIds] = useState<Set<string>>(new Set());
 
   useEffect(() => {
     loadDataset()
@@ -86,25 +86,22 @@ export function App() {
 
   const filtered = useMemo(() => {
     if (!dataset) return [];
-    return dataset.incidents.filter((incident) => {
-      if (!categories.has(incident.category)) return false;
-      if (incident.status === "confirmed" && !showConfirmed) return false;
-      if (incident.status === "unconfirmed" && !showUnconfirmed) return false;
-      return true;
-    });
+    return dataset.incidents.filter((incident) =>
+      matchesIncidentFilters(incident, { categories, showConfirmed, showUnconfirmed }),
+    );
   }, [dataset, categories, showConfirmed, showUnconfirmed]);
 
   const visible = useMemo(
-    () => filtered.filter((incident) => Date.parse(incident.time) <= cursorMs),
+    () => filtered.filter((incident) => isIncidentVisibleAt(incident, cursorMs)),
     [filtered, cursorMs],
   );
 
-  useEffect(() => {
+  const pulseIds = useMemo(() => {
     const appeared = visible.filter((incident) => {
       const t = Date.parse(incident.time);
       return cursorMs - t < 12 * 60_000;
     });
-    setPulseIds(new Set(appeared.map((incident) => incident.id)));
+    return new Set(appeared.map((incident) => incident.id));
   }, [visible, cursorMs]);
 
   const selected = visible.find((incident) => incident.id === selectedId) ?? null;
@@ -186,8 +183,8 @@ export function App() {
       </header>
 
       <div className="coverage-banner">
-        Interim record as of {formatBerlinTime(dataset.summary.as_of, true)} CET. Coverage currently runs to about 03:08 and will be
-        updated after the morning police and fire brigade reports.
+        Interim record as of {formatBerlinTime(dataset.summary.as_of, true)} CET. Coverage currently
+        runs to about 03:08 and will be updated after the morning police and fire brigade reports.
       </div>
 
       <div className="workspace">
@@ -202,21 +199,36 @@ export function App() {
               <Counter label="Deaths" value={sum(confirmedVisible, "deaths")} />
               <Counter
                 label="Fires"
-                value={visible.filter((incident) => incident.category === "fire" || incident.category === "vehicle_fire").length}
+                value={
+                  visible.filter(
+                    (incident) =>
+                      incident.category === "fire" || incident.category === "vehicle_fire",
+                  ).length
+                }
               />
             </div>
-            <p className="section-note">Counts from mapped incidents only. They are not the citywide night totals.</p>
+            <p className="section-note">
+              Counts from mapped incidents only. They are not the citywide night totals.
+            </p>
           </section>
 
           <section>
             <h2>Layers</h2>
             <label className="toggle">
-              <input type="checkbox" checked={showConfirmed} onChange={(event) => setShowConfirmed(event.target.checked)} />
+              <input
+                type="checkbox"
+                checked={showConfirmed}
+                onChange={(event) => setShowConfirmed(event.target.checked)}
+              />
               <span className="swatch confirmed" />
               Confirmed
             </label>
             <label className="toggle">
-              <input type="checkbox" checked={showUnconfirmed} onChange={(event) => setShowUnconfirmed(event.target.checked)} />
+              <input
+                type="checkbox"
+                checked={showUnconfirmed}
+                onChange={(event) => setShowUnconfirmed(event.target.checked)}
+              />
               <span className="swatch unconfirmed" />
               Unconfirmed social
             </label>
@@ -229,7 +241,9 @@ export function App() {
             <h2>Categories</h2>
             <div className="filters">
               {CATEGORIES.map((category) => {
-                const count = dataset.incidents.filter((incident) => incident.category === category).length;
+                const count = dataset.incidents.filter(
+                  (incident) => incident.category === category,
+                ).length;
                 return (
                   <button
                     key={category}
@@ -250,7 +264,11 @@ export function App() {
             <p className="section-note">Separate cut-off times. Figures are not additive.</p>
             <div className="fire-pair">
               {dataset.summary.totals
-                .filter((total) => total.metric === "fire_brigade_fire_callouts" || total.metric === "fire_brigade_fires")
+                .filter(
+                  (total) =>
+                    total.metric === "fire_brigade_fire_callouts" ||
+                    total.metric === "fire_brigade_fires",
+                )
                 .map((total) => (
                   <article key={total.metric} className="total fire-total">
                     <div className="total-head">
@@ -332,7 +350,9 @@ export function App() {
                   {precisionLabel(selected.location.precision)} · {selected.location.district}
                 </span>
               </p>
-              <p className="mono coords">{formatCoord(selected.location.lat, selected.location.lng)}</p>
+              <p className="mono coords">
+                {formatCoord(selected.location.lat, selected.location.lng)}
+              </p>
               <dl>
                 <div>
                   <dt>Category</dt>
@@ -361,11 +381,15 @@ export function App() {
               </dl>
               {selected.status === "unconfirmed" ? (
                 <p className="unconfirmed-note">
-                  Why unconfirmed: {unconfirmedReason(selected.summary) ?? "Only social posts were found for this report."}
+                  Why unconfirmed:{" "}
+                  {unconfirmedReason(selected.summary) ??
+                    "Only social posts were found for this report."}
                 </p>
               ) : null}
               <p className="summary">
-                {selected.status === "unconfirmed" ? summaryWithoutUnconfirmedNote(selected.summary) : selected.summary}
+                {selected.status === "unconfirmed"
+                  ? summaryWithoutUnconfirmedNote(selected.summary)
+                  : selected.summary}
               </p>
               <ul className="sources">
                 {selected.sources.map((source) => (
@@ -375,7 +399,11 @@ export function App() {
                     </a>
                     <span className="source-meta">
                       <span className="mono">{source.type}</span>
-                      {source.posted_at ? <span className="mono muted">{formatBerlinTime(source.posted_at, true)}</span> : null}
+                      {source.posted_at ? (
+                        <span className="mono muted">
+                          {formatBerlinTime(source.posted_at, true)}
+                        </span>
+                      ) : null}
                       {source.has_video ? <span className="video-badge">VIDEO</span> : null}
                     </span>
                   </li>
@@ -388,7 +416,11 @@ export function App() {
         <aside className={`feed ${sheetOpen ? "open" : ""}`}>
           <div className="feed-head">
             <h2>Chronological feed</h2>
-            <button type="button" className="text-btn sheet-toggle" onClick={() => setSheetOpen((open) => !open)}>
+            <button
+              type="button"
+              className="text-btn sheet-toggle"
+              onClick={() => setSheetOpen((open) => !open)}
+            >
               {sheetOpen ? "HIDE" : "FEED"}
             </button>
           </div>
@@ -442,14 +474,24 @@ export function App() {
               </button>
             ))}
           </div>
-          <span className="mono cursor-label">{formatBerlinTime(new Date(cursorMs).toISOString(), true)}</span>
-          <button type="button" className="text-btn timeline-toggle" onClick={() => setTimelineOpen((open) => !open)}>
+          <span className="mono cursor-label">
+            {formatBerlinTime(new Date(cursorMs).toISOString(), true)}
+          </span>
+          <button
+            type="button"
+            className="text-btn timeline-toggle"
+            onClick={() => setTimelineOpen((open) => !open)}
+          >
             {timelineOpen ? "COLLAPSE" : "TIMELINE"}
           </button>
         </div>
         <div className="histogram" aria-hidden="true">
           {histogram.map((count, index) => (
-            <span key={index} style={{ height: `${(count / maxBucket) * 100}%` }} className={index / 48 <= progress ? "past" : ""} />
+            <span
+              key={index}
+              style={{ height: `${(count / maxBucket) * 100}%` }}
+              className={index / 48 <= progress ? "past" : ""}
+            />
           ))}
         </div>
         <input
@@ -496,30 +538,38 @@ export function App() {
               </button>
             </header>
             <p>
-              Coverage currently runs to about 03:08 on 1 January 2027. The map will be updated after the morning police and fire
-              brigade reports. Later incidents between 03:08 and 06:00 are not yet covered.
+              Coverage currently runs to about 03:08 on 1 January 2027. The map will be updated
+              after the morning police and fire brigade reports. Later incidents between 03:08 and
+              06:00 are not yet covered.
             </p>
             <p>
-              Confirmed incidents are those reported by an official source — Polizei Berlin or Berliner Feuerwehr — or by at least one
-              established news outlet. Unconfirmed incidents are social posts from X or Reddit with a specific place and time. They sit on
-              a separate grey layer.
+              Confirmed incidents are those reported by an official source — Polizei Berlin or
+              Berliner Feuerwehr — or by at least one established news outlet. Unconfirmed incidents
+              are social posts from X or Reddit with a specific place and time. They sit on a
+              separate grey layer.
             </p>
             <p>
-              When a confirmed report matches a social post in the same area, within about 45 minutes, and of the same type, the social
-              post is attached as an extra source on the confirmed incident.
+              When a confirmed report matches a social post in the same area, within about 45
+              minutes, and of the same type, the social post is attached as an extra source on the
+              confirmed incident.
             </p>
             <p>
-              Night-wide figures are interim and use different cut-off times. The fire brigade reported 259 fire call-outs up to midnight,
-              and separately more than 240 fires attended as of 01:48. Those figures are shown with their times and sources. They are not
-              merged.
+              Night-wide figures are interim and use different cut-off times. The fire brigade
+              reported 259 fire call-outs up to midnight, and separately more than 240 fires
+              attended as of 01:48. Those figures are shown with their times and sources. They are
+              not merged.
             </p>
             <p>
-              Locations may be approximate. District-only reports are drawn as a wide circle, not a street address. The later Neukölln
-              apartment-fire reports were merged into the Böhmische Straße incident once the street was published. The Gropiusstadt fire
-              stays separate. Follow official police channels for public safety information. This page does not re-host video; source
-              links open the original post or article.
+              Locations may be approximate. District-only reports are drawn as a wide circle, not a
+              street address. The later Neukölln apartment-fire reports were merged into the
+              Böhmische Straße incident once the street was published. The Gropiusstadt fire stays
+              separate. Follow official police channels for public safety information. This page
+              does not re-host video; source links open the original post or article.
             </p>
-            <p>No names or faces of private people are published here beyond what official sources already released.</p>
+            <p>
+              No names or faces of private people are published here beyond what official sources
+              already released.
+            </p>
             <h3>Interim official figures</h3>
             <p className="section-note">Separate cut-off times. Figures are not additive.</p>
             <div className="totals modal-totals">
@@ -569,9 +619,12 @@ export function App() {
               <a href="https://www.openmaptiles.org/" target="_blank" rel="noreferrer">
                 OpenMapTiles
               </a>
-              . District boundaries are the official Berlin ALKIS data, simplified, under dl-de-zero-2.0.
+              . District boundaries are the official Berlin ALKIS data, simplified, under
+              dl-de-zero-2.0.
             </p>
-            <p className="section-note">Record compiled {formatBerlinTime(dataset.summary.as_of, true)} CET.</p>
+            <p className="section-note">
+              Record compiled {formatBerlinTime(dataset.summary.as_of, true)} CET.
+            </p>
           </div>
         </div>
       ) : null}

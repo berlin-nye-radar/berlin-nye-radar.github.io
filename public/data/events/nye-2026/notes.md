@@ -45,7 +45,7 @@ All direct access failed:
 - https://old.reddit.com/r/berlin/new/ HTML: HTTP 403.
 - r/germany and r/de: www RSS HTTP 429 (r/germany search RSS 404), old.reddit HTML 403.
 - JSON feeds: HTTP 403.
-- The web fetch tool could read the r/berlin, r/germany and r/de front pages, but only pinned or unrelated posts, plus the title of an r/berlin post "If you are used to NYE being like this, there is sth wrong with you", which is general commentary. Reddit r/berlin, author not recorded, publish time not recorded, https://www.reddit.com/r/berlin/comments/1yy9omu/if_you_are_used_to_nye_being_like_this_there_is/. The r/de "Silvester-Laberfaden 2026" thread loaded without comments. Reddit r/de, author not recorded, publish time not recorded, and the thread URL was not recorded in the research notes.
+- A public page fetch could read the r/berlin, r/germany and r/de front pages, but only pinned or unrelated posts, plus the title of an r/berlin post "If you are used to NYE being like this, there is sth wrong with you", which is general commentary. Reddit r/berlin, author not recorded, publish time not recorded, https://www.reddit.com/r/berlin/comments/1yy9omu/if_you_are_used_to_nye_being_like_this_there_is/. The r/de "Silvester-Laberfaden 2026" thread loaded without comments. Reddit r/de, author not recorded, publish time not recorded, and the thread URL was not recorded in the research notes.
 - The first Reddit pass found no usable items. A later logged-in browser pass is recorded below.
 
 ## District coverage

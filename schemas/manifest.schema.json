@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/michaelwond/berlin-nye-tracker/schemas/manifest.schema.json",
+  "title": "Berlin NYE event manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "eventId",
+    "title",
+    "timezone",
+    "windowStart",
+    "windowEnd",
+    "coverageUntil",
+    "incidentsPath",
+    "summaryPath"
+  ],
+  "properties": {
+    "eventId": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "timezone": { "type": "string", "minLength": 1 },
+    "windowStart": { "type": "string", "format": "date-time" },
+    "windowEnd": { "type": "string", "format": "date-time" },
+    "coverageUntil": { "type": "string", "format": "date-time" },
+    "incidentsPath": { "type": "string", "minLength": 1 },
+    "summaryPath": { "type": "string", "minLength": 1 }
+  }
+}

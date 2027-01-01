@@ -96,7 +96,10 @@ export function unconfirmedReason(summary: string): string | null {
 }
 
 export function summaryWithoutUnconfirmedNote(summary: string): string {
-  return summary.replace(/\s*Unconfirmed:\s*.+?\.(?:\s+|$)/, " ").replace(/\s+/g, " ").trim();
+  return summary
+    .replace(/\s*Unconfirmed:\s*.+?\.(?:\s+|$)/, " ")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 export function timePrecisionLabel(precision: Incident["time_precision"]): string {

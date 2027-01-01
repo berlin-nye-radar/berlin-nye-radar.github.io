@@ -17,7 +17,11 @@ type Props = {
   onReady?: (map: Map) => void;
 };
 
-function toFeatureCollection(incidents: Incident[], visibleIds: Set<string>, pulseIds: Set<string>) {
+function toFeatureCollection(
+  incidents: Incident[],
+  visibleIds: Set<string>,
+  pulseIds: Set<string>,
+) {
   return {
     type: "FeatureCollection" as const,
     features: incidents
@@ -39,7 +43,14 @@ function toFeatureCollection(incidents: Incident[], visibleIds: Set<string>, pul
   };
 }
 
-export function MapCanvas({ incidents, visibleIds, selectedId, pulseIds, onSelect, onReady }: Props) {
+export function MapCanvas({
+  incidents,
+  visibleIds,
+  selectedId,
+  pulseIds,
+  onSelect,
+  onReady,
+}: Props) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<Map | null>(null);
   const radarRef = useRef<HTMLCanvasElement | null>(null);
@@ -48,10 +59,12 @@ export function MapCanvas({ incidents, visibleIds, selectedId, pulseIds, onSelec
   const pulseRef = useRef(pulseIds);
   const selectRef = useRef(onSelect);
 
-  incidentsRef.current = incidents;
-  visibleRef.current = visibleIds;
-  pulseRef.current = pulseIds;
-  selectRef.current = onSelect;
+  useEffect(() => {
+    incidentsRef.current = incidents;
+    visibleRef.current = visibleIds;
+    pulseRef.current = pulseIds;
+    selectRef.current = onSelect;
+  }, [incidents, visibleIds, pulseIds, onSelect]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -280,13 +293,15 @@ export function MapCanvas({ incidents, visibleIds, selectedId, pulseIds, onSelec
       zoom: incident.location.precision === "district" ? 11.2 : 12.6,
       speed: 0.9,
       essential: true,
-      padding: mobile ? { top: 24, bottom: 280, left: 16, right: 16 } : { top: 24, bottom: 24, left: 24, right: 24 },
+      padding: mobile
+        ? { top: 24, bottom: 280, left: 16, right: 16 }
+        : { top: 24, bottom: 24, left: 24, right: 24 },
     });
   }, [selectedId, incidents]);
 
   useEffect(() => {
     let frame = 0;
-    let start = performance.now();
+    const start = performance.now();
     const canvas = radarRef.current;
     const map = mapRef.current;
     if (!canvas || !map) return;
@@ -297,7 +312,10 @@ export function MapCanvas({ incidents, visibleIds, selectedId, pulseIds, onSelec
       if (!current || !surface) return;
       const rect = current.getContainer().getBoundingClientRect();
       const dpr = window.devicePixelRatio || 1;
-      if (surface.width !== Math.floor(rect.width * dpr) || surface.height !== Math.floor(rect.height * dpr)) {
+      if (
+        surface.width !== Math.floor(rect.width * dpr) ||
+        surface.height !== Math.floor(rect.height * dpr)
+      ) {
         surface.width = Math.floor(rect.width * dpr);
         surface.height = Math.floor(rect.height * dpr);
         surface.style.width = `${rect.width}px`;
@@ -334,14 +352,9 @@ export function MapCanvas({ incidents, visibleIds, selectedId, pulseIds, onSelec
       frame = requestAnimationFrame(draw);
     };
 
-    const onMove = () => {
-      start = start;
-    };
-    map.on("move", onMove);
     frame = requestAnimationFrame(draw);
     return () => {
       cancelAnimationFrame(frame);
-      map.off("move", onMove);
     };
   }, []);
 
