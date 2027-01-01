@@ -2,7 +2,7 @@
   {
     "id": "nye26-002",
     "title": "Two arrests and fireworks thrown at \"Gen Z regelt\" demonstration",
-    "summary": "During the \"Gen Z regelt\" demonstration, which marched from Frankfurter Tor through Friedrichshain, police arrested two people at about 19:30 and reported that fireworks were thrown. Police later described the march as having passed without notable incidents. The name \"Gen Z regelt\" is quoted from the rbb24 Silvester-Ticker, author not named, 31 Dec 2026, 21:54 CET, https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html.",
+    "summary": "During the \"Gen Z regelt\" demonstration, which marched from Frankfurter Tor through Friedrichshain, police arrested two people at about 19:30 and reported that fireworks were thrown. Police later described the march as having passed without notable incidents. In its balance on 1 January, police said pyrotechnics were set off during the march and a smoke pot was thrown towards officers. The name \"Gen Z regelt\" is quoted from the rbb24 Silvester-Ticker, author not named, 31 Dec 2026, 21:54 CET, https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html.",
     "category": "arrest",
     "severity": 2,
     "status": "confirmed",
@@ -35,13 +35,20 @@
         "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
         "has_video": false,
         "posted_at": "2026-12-31T19:50:00+01:00"
+      },
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
       }
     ]
   },
   {
     "id": "nye26-001",
     "title": "Two boys found with homemade explosive device",
-    "summary": "Plainclothes officers stopped a 13-year-old and a 14-year-old on Bülowstraße in Schöneberg at about 19:45 who had tied F3 firecrackers to a petrol bottle. The device was seized before it could be lit, and both boys were handed over to their parents.",
+    "summary": "Plainclothes officers stopped a 13-year-old and a 14-year-old on Bülowstraße in Schöneberg at about 19:45 who had tied F3 firecrackers to a petrol bottle. The device was seized before it could be lit, and both boys were handed over to their parents. In its balance on 1 January, police added that a further such homemade item was found during a subsequent search of an apartment.",
     "category": "other",
     "severity": 2,
     "status": "confirmed",
@@ -88,6 +95,13 @@
         "url": "https://www.bz-berlin.de/berlin/silvester-in-berlin-5500-einsatzkraefte-gesperrte-u-bahnhoefe-6b36aeb8a11b8fcd31850996",
         "has_video": false,
         "posted_at": "2027-01-01T01:35:00+01:00"
+      },
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
       }
     ]
   },
@@ -179,7 +193,7 @@
   {
     "id": "nye26-004",
     "title": "Fireworks fired from a car at groups of people",
-    "summary": "Plainclothes officers spotted a car in the area of Sonnenallee and Hermannplatz from which fireworks were fired at groups of people. A riot-police unit stopped the car on Urbanstraße in Kreuzberg. The driver was under the influence of drugs, fireworks were found in the car, and police said no injured people were known.",
+    "summary": "Plainclothes officers spotted a car in the area of Sonnenallee and Hermannplatz from which fireworks were fired at groups of people. A riot-police unit stopped the car on Urbanstraße in Kreuzberg. The driver was under the influence of drugs, fireworks were found in the car, and police said no injured people were known. In its balance on 1 January, police said five suspects were arrested after the car was stopped, and Interior Senator Iris Spranger said the five would be brought before a custody judge.",
     "category": "assault",
     "severity": 3,
     "status": "confirmed",
@@ -196,7 +210,7 @@
       "injured": 0,
       "officers_injured": 0,
       "deaths": 0,
-      "arrests": 0
+      "arrests": 5
     },
     "sources": [
       {
@@ -232,6 +246,13 @@
         "type": "media",
         "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html",
         "has_video": false
+      },
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
       }
     ]
   },
@@ -446,6 +467,52 @@
     ]
   },
   {
+    "id": "nye26-014",
+    "title": "Cellar fire on Landsberger Allee, stairwells filled with smoke",
+    "summary": "At about 22:56 on New Year's Eve, the fire brigade was called to a cellar fire in an eleven-storey residential building on Landsberger Allee in Fennpfuhl, Lichtenberg, where several spots in the cellar were burning. Smoke spread into several stairwells and some smoke entered apartments; 61 fire brigade personnel were deployed and police took over to investigate the cause. The fire brigade reported that 15 people were checked by rescue services and four were taken to hospital with light injuries, revising the earlier report that apparently nobody had been injured.",
+    "category": "fire",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T22:56:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Landsberger Allee, Fennpfuhl, Lichtenberg",
+      "district": "Lichtenberg",
+      "lat": 52.5329127,
+      "lng": 13.4759403,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 4,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:11:00+01:00"
+      },
+      {
+        "name": "PolReporter on X (photos)",
+        "type": "social",
+        "url": "https://x.com/PolReporter/status/2138827075691937915",
+        "has_video": false,
+        "posted_at": "2027-01-01T03:38:06+01:00"
+      },
+      {
+        "name": "Berliner Feuerwehr",
+        "type": "official",
+        "url": "https://www.berliner-feuerwehr.de/aktuelles/einsaetze/brandbekaempfung-in-fennpfuhl-5624/",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:56:00+01:00"
+      }
+    ]
+  },
+  {
     "id": "nye26-011",
     "title": "Cars shot at with fireworks around Alexanderplatz",
     "summary": "A Berliner Zeitung reporter near Alexanderplatz reported that cars were occasionally being shot at with fireworks, while the area inside the ban zone remained comparatively quiet.",
@@ -566,52 +633,6 @@
         "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
         "has_video": false,
         "posted_at": "2026-12-31T22:48:00+01:00"
-      }
-    ]
-  },
-  {
-    "id": "nye26-014",
-    "title": "Cellar fire on Landsberger Allee, stairwells filled with smoke",
-    "summary": "At about 22:56 on New Year's Eve, the fire brigade was called to a cellar fire in an eleven-storey residential building on Landsberger Allee in Fennpfuhl, Lichtenberg, where several spots in the cellar were burning. Smoke spread into several stairwells and some smoke entered apartments; 61 fire brigade personnel were deployed and police took over to investigate the cause. The fire brigade reported that 15 people were checked by rescue services and four were taken to hospital with light injuries, revising the earlier report that apparently nobody had been injured.",
-    "category": "fire",
-    "severity": 3,
-    "status": "confirmed",
-    "time": "2026-12-31T22:56:00+01:00",
-    "time_precision": "approx",
-    "location": {
-      "label": "Landsberger Allee, Fennpfuhl, Lichtenberg",
-      "district": "Lichtenberg",
-      "lat": 52.5329127,
-      "lng": 13.4759403,
-      "precision": "street"
-    },
-    "casualties": {
-      "injured": 4,
-      "officers_injured": 0,
-      "deaths": 0,
-      "arrests": 0
-    },
-    "sources": [
-      {
-        "name": "Tagesspiegel Liveblog",
-        "type": "media",
-        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
-        "has_video": false,
-        "posted_at": "2026-12-31T23:11:00+01:00"
-      },
-      {
-        "name": "PolReporter on X (photos)",
-        "type": "social",
-        "url": "https://x.com/PolReporter/status/2138827075691937915",
-        "has_video": false,
-        "posted_at": "2027-01-01T03:38:06+01:00"
-      },
-      {
-        "name": "Berliner Feuerwehr",
-        "type": "official",
-        "url": "https://www.berliner-feuerwehr.de/aktuelles/einsaetze/brandbekaempfung-in-fennpfuhl-5624/",
-        "has_video": false,
-        "posted_at": "2026-12-31T22:56:00+01:00"
       }
     ]
   },
@@ -883,7 +904,7 @@
   {
     "id": "nye26-020",
     "title": "Speed camera blown up at Mehringdamm / Bergmannstraße in Kreuzberg",
-    "summary": "A speed camera at Mehringdamm corner Bergmannstraße in Kreuzberg was destroyed during New Year's Eve, according to an rbb reporter; videos had shown a firework exploding at the device. An X user reported the incident at 00:39 after seeing a TikTok livestream, and the earliest X copy found of the viral video was posted by @boersenbelfort at 01:44 (~244K views as of 07:40), https://x.com/boersenbelfort/status/2138798516503822498. NewsFokus, no separate author named, reposted it at 01:57 on 1 Jan 2027, captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\" (https://x.com/NewsFokus/status/2138801844193259580).",
+    "summary": "A speed camera at Mehringdamm corner Bergmannstraße in Kreuzberg was destroyed during New Year's Eve, according to an rbb reporter; videos had shown a firework exploding at the device. An X user reported the incident at 00:39 after seeing a TikTok livestream, and the earliest X copy found of the viral video was posted by @boersenbelfort at 01:44 (~492K views as of about 14:55). NewsFokus, no separate author named, reposted it at 01:57 on 1 Jan 2027, captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\" (https://x.com/NewsFokus/status/2138801844193259580).",
     "category": "property_damage",
     "severity": 2,
     "status": "confirmed",
@@ -911,7 +932,7 @@
         "posted_at": "2027-01-01T02:54:00+01:00"
       },
       {
-        "name": "X user video (original viral post, ~244K views as of 07:40)",
+        "name": "X user video (original viral post, ~492K views as of about 14:55)",
         "type": "social",
         "url": "https://x.com/boersenbelfort/status/2138798516503822498",
         "has_video": true,
@@ -951,6 +972,13 @@
         "url": "https://x.com/yungfuze1/status/2138785516854165637",
         "has_video": false,
         "posted_at": "2027-01-01T00:52:58+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:07:00+01:00"
       }
     ]
   },
@@ -1127,11 +1155,11 @@
   {
     "id": "nye26-025",
     "title": "Five cars on fire on Kinzigstraße in Friedrichshain",
-    "summary": "Five cars burned on Kinzigstraße near the Samariterstraße U-Bahn station in Friedrichshain, a firefighter told the Tagesspiegel. The firefighting was already finished when this was reported at about 02:27. The cause was not stated.",
+    "summary": "At about 00:45, two cars parked on opposite sides of Kinzigstraße in Friedrichshain caught fire, and the flames spread to further vehicles; the fire brigade extinguished fires on five vehicles in total, according to the police balance published on 1 January. A firefighter had earlier told the Tagesspiegel that five cars burned on Kinzigstraße near the Samariterstraße U-Bahn station. The Berliner Zeitung later reported that police assume arson, giving a time of about 01:00 and four cars.",
     "category": "vehicle_fire",
     "severity": 3,
     "status": "confirmed",
-    "time": "2027-01-01T02:27:00+01:00",
+    "time": "2027-01-01T00:45:00+01:00",
     "time_precision": "approx",
     "location": {
       "label": "Kinzigstraße near Samariterstraße, Friedrichshain",
@@ -1160,6 +1188,20 @@
         "url": "https://x.com/PolReporter/status/2138828778432246053",
         "has_video": false,
         "posted_at": "2027-01-01T03:44:52+01:00"
+      },
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2027-01-01T06:30:00+01:00"
       }
     ]
   },
@@ -1204,8 +1246,8 @@
   },
   {
     "id": "nye26-027",
-    "title": "Man pushed against M13 tram at S+U Frankfurter Allee dies",
-    "summary": "At the S+U Frankfurter Allee tram stop, a man was allegedly pushed against an M13 tram heading to Warschauer Straße, dragged several metres and hit his head on the track bed; he died at the scene despite resuscitation by nearby fire brigade crews. Police said the driver initially did not notice and was stopped shortly afterwards; the traffic accident unit of Direktion 2 is investigating.",
+    "title": "Man dies after colliding with M13 tram at S+U Frankfurter Allee",
+    "summary": "At about 03:15, at the S+U Frankfurter Allee tram stop, a man came against an M13 tram heading to Warschauer Straße, was dragged several metres and hit his head on the track bed; he died at the scene despite resuscitation by nearby fire brigade crews. Police said the driver initially did not notice and was stopped shortly afterwards; the traffic accident unit of Direktion 2 is investigating. Later on 1 January, a police spokesperson said there were so far no indications of third-party fault, and media reports described the dead man as older. The Berliner Feuerwehr lists the call at 03:24 as a tram accident with one fatality at Möllendorfstraße / Frankfurter Allee. No arrest had been reported as of about 14:50.",
     "category": "assault",
     "severity": 5,
     "status": "confirmed",
@@ -1231,6 +1273,25 @@
         "url": "https://x.com/polizeiberlin/status/2138867987788533941",
         "has_video": false,
         "posted_at": "2027-01-01T06:20:41+01:00"
+      },
+      {
+        "name": "Berliner Feuerwehr Silvesterbilanz",
+        "type": "official",
+        "url": "https://www.berliner-feuerwehr.de/aktuelles/nachrichten/silvesterbilanz-der-berliner-feuerwehr-3-5626/",
+        "has_video": false
+      },
+      {
+        "name": "WELT (dpa)",
+        "type": "media",
+        "url": "https://www.welt.de/regionales/berlin/article6b373fde5a25007e0a373570/mann-prallt-gegen-fahrende-tram-und-stirbt.html",
+        "has_video": false
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T06:12:00+01:00"
       }
     ]
   },
@@ -1295,6 +1356,438 @@
         "url": "https://www.tagesspiegel.de/gesellschaft/panorama/200-festnahmen-in-berlin-pyro-angriffe-auf-sicherheitskrafte-so-lief-die-silvesternacht-in-deutschland--eine-erste-bilanz-16472270.html",
         "has_video": false,
         "posted_at": "2027-01-01T07:43:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-030",
+    "title": "Café windows smashed and pyrotechnics thrown in at Mehringplatz",
+    "summary": "At about 23:30, unknown people smashed the windows of a café at Mehringplatz in Kreuzberg and threw pyrotechnics inside, setting a bench on fire. The fire brigade put out the fire, and nobody was injured.",
+    "category": "property_damage",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2026-12-31T23:30:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Mehringplatz, Kreuzberg",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.4989,
+      "lng": 13.3918,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:43:00+01:00"
+      },
+      {
+        "name": "B.Z.",
+        "type": "media",
+        "url": "https://www.bz-berlin.de/berlin/berlin-silvesterbilanz-200-festnahmen-600-braende-6b374b301b31058e323d43a8",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:48:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-031",
+    "title": "Dumpster and three motorcycles set on fire at Kiehlufer / Teupitzer Straße",
+    "summary": "At about 23:30, unknown people pushed a dumpster and three motorcycles onto the street at Kiehlufer corner Teupitzer Straße in Neukölln and set them on fire. The fire brigade put out the fire.",
+    "category": "vehicle_fire",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2026-12-31T23:30:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Kiehlufer / Teupitzer Straße, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4795829,
+      "lng": 13.4554911,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/berlin-silvester-polizei-ermittlungsverfahren-pyrotechnik-10750584",
+        "has_video": false
+      }
+    ]
+  },
+  {
+    "id": "nye26-032",
+    "title": "Car on fire at Harzer Straße / Teupitzer Straße in Neukölln",
+    "summary": "Shortly after midnight, a car was on fire at Harzer Straße corner Teupitzer Straße in Neukölln, according to the Berliner Zeitung (which spelled the corner 'Tollpitzer Straße'). No cause or casualty details were reported.",
+    "category": "vehicle_fire",
+    "severity": 1,
+    "status": "confirmed",
+    "time": "2027-01-01T00:00:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Harzer Straße / Teupitzer Straße, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4823868,
+      "lng": 13.4559565,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2027-01-01T06:30:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-033",
+    "title": "Man seriously injured in knife attack on Spreestraße in Niederschöneweide",
+    "summary": "At about 00:30 on Spreestraße in Niederschöneweide, a 25-year-old man got into an argument with one or more unknown attackers, who inflicted numerous cuts and stab wounds to his arms, upper body and head and sprayed him with irritant gas. He was seriously injured and taken to hospital for inpatient treatment. Police are investigating aggravated assault.",
+    "category": "assault",
+    "severity": 4,
+    "status": "confirmed",
+    "time": "2027-01-01T00:30:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Spreestraße, Niederschöneweide",
+      "district": "Treptow-Köpenick",
+      "lat": 52.4574,
+      "lng": 13.5117,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 1,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757360.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:18:00+01:00"
+      },
+      {
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T14:18:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-034",
+    "title": "Pyrotechnics detonated inside a primary school on Mercatorweg",
+    "summary": "At about 00:10, unknown people ignited pyrotechnics inside a primary school building on Mercatorweg in Lichterfelde. The detonation blew the window front of a classroom out of the masonry, and furniture caught fire; the fire brigade extinguished it.",
+    "category": "property_damage",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2027-01-01T00:10:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Mercatorweg, Lichterfelde",
+      "district": "Steglitz-Zehlendorf",
+      "lat": 52.4122,
+      "lng": 13.3189,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
+      },
+      {
+        "name": "B.Z.",
+        "type": "media",
+        "url": "https://www.bz-berlin.de/berlin/berlin-silvesterbilanz-200-festnahmen-600-braende-6b374b301b31058e323d43a8",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:48:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/berlin-silvester-polizei-ermittlungsverfahren-pyrotechnik-10750584",
+        "has_video": false
+      }
+    ]
+  },
+  {
+    "id": "nye26-035",
+    "title": "Police officer hit on the back of the head by a rocket on Unter den Linden",
+    "summary": "At about 00:20, a firework rocket hit a police officer on the back of the head on Unter den Linden in Mitte. He suffered burns but was able to continue his duty.",
+    "category": "pyro_attack_on_emergency_services",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2027-01-01T00:20:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Unter den Linden, Mitte",
+      "district": "Mitte",
+      "lat": 52.5172,
+      "lng": 13.39,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 1,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:43:00+01:00"
+      },
+      {
+        "name": "B.Z.",
+        "type": "media",
+        "url": "https://www.bz-berlin.de/berlin/berlin-silvesterbilanz-200-festnahmen-600-braende-6b374b301b31058e323d43a8",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:48:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-036",
+    "title": "Two people stopped over graffiti on a tram stop in Prenzlauer Berg",
+    "summary": "At about 03:30 in Prenzlauer Berg, officers stopped two people suspected of having sprayed paint on a tram stop. Force was used during the subsequent police measures; one of those involved later complained of pain in the face but declined medical treatment. No street was named.",
+    "category": "property_damage",
+    "severity": 1,
+    "status": "confirmed",
+    "time": "2027-01-01T03:30:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Prenzlauer Berg",
+      "district": "Pankow",
+      "lat": 52.5398466,
+      "lng": 13.4285652,
+      "precision": "district"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/berlin-silvester-polizei-ermittlungsverfahren-pyrotechnik-10750584",
+        "has_video": false
+      }
+    ]
+  },
+  {
+    "id": "nye26-037",
+    "title": "Group throws e-scooters into a fire at Frankfurter Tor",
+    "summary": "Shortly after 03:30, officers saw about 20 people at Frankfurter Tor in Friedrichshain throwing several e-scooters into an existing fire. When uniformed police arrived, the group left unrecognised. The fire brigade put out the fire.",
+    "category": "fire",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2027-01-01T03:30:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Frankfurter Tor, Friedrichshain",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.5158121,
+      "lng": 13.4540029,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:43:00+01:00"
+      },
+      {
+        "name": "B.Z.",
+        "type": "media",
+        "url": "https://www.bz-berlin.de/berlin/berlin-silvesterbilanz-200-festnahmen-600-braende-6b374b301b31058e323d43a8",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:48:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-038",
+    "title": "Car on fire on Bänschstraße in Friedrichshain",
+    "summary": "At about 03:50, police supported the Berliner Feuerwehr while it extinguished a burning car on Bänschstraße in Friedrichshain. No cause or casualty details were reported.",
+    "category": "vehicle_fire",
+    "severity": 1,
+    "status": "confirmed",
+    "time": "2027-01-01T03:50:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Bänschstraße, Friedrichshain",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.5184273,
+      "lng": 13.46368,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin, provisional balance",
+        "type": "official",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:27:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/berlin-silvester-polizei-ermittlungsverfahren-pyrotechnik-10750584",
+        "has_video": false
+      }
+    ]
+  },
+  {
+    "id": "nye26-039",
+    "title": "18-year-old stabbed during a fight in Niederschönhausen",
+    "summary": "During a fight between several people in Niederschönhausen, an 18-year-old was apparently stabbed during the night. He was taken to hospital accompanied by an emergency doctor; the attacker fled and criminal police are investigating. No street or exact time was reported.",
+    "category": "assault",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2027-01-01T00:00:00+01:00",
+    "time_precision": "night",
+    "location": {
+      "label": "Niederschönhausen",
+      "district": "Pankow",
+      "lat": 52.5858062,
+      "lng": 13.401397,
+      "precision": "district"
+    },
+    "casualties": {
+      "injured": 1,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2027-01-01T07:00:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-040",
+    "title": "Car in flames on Kurfürstendamm",
+    "summary": "FOCUS online reported, in its account of the Silvesternacht, that a car was in flames on the Kurfürstendamm. No time, cause or exact spot on the long boulevard was given.",
+    "category": "vehicle_fire",
+    "severity": 1,
+    "status": "confirmed",
+    "time": "2027-01-01T00:00:00+01:00",
+    "time_precision": "night",
+    "location": {
+      "label": "Kurfürstendamm, Charlottenburg",
+      "district": "Charlottenburg-Wilmersdorf",
+      "lat": 52.5025473,
+      "lng": 13.3258037,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "FOCUS online",
+        "type": "media",
+        "url": "https://www.focus.de/panorama/ein-verkehrstoter-20-boellerverletzte-und-ein-terrorverdacht_28327f2c-574a-4ba6-8830-e7d0174b5353.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T12:53:00+01:00"
       }
     ]
   }

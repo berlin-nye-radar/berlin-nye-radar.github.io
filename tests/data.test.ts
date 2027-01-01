@@ -17,8 +17,8 @@ describe("live event data", () => {
   const summary = summarySchema.parse(readJson("public/data/events/nye-2026/summary.json"));
 
   it("keeps the published 03:37 counts", () => {
-    expect(incidents).toHaveLength(28);
-    expect(incidents.filter((incident) => incident.status === "confirmed")).toHaveLength(25);
+    expect(incidents).toHaveLength(39);
+    expect(incidents.filter((incident) => incident.status === "confirmed")).toHaveLength(36);
     expect(incidents.filter((incident) => incident.status === "unconfirmed")).toHaveLength(3);
   });
 
@@ -37,7 +37,7 @@ describe("live event data", () => {
     const validateSummary = ajv.compile(readJson("schemas/summary.schema.json") as object);
     expect(validateIncidents(readJson("public/data/events/nye-2026/incidents.json"))).toBe(true);
     expect(validateSummary(readJson("public/data/events/nye-2026/summary.json"))).toBe(true);
-    expect(summary.as_of).toBe("2027-01-01T03:37:00+01:00");
+    expect(summary.as_of).toBe("2027-01-01T14:55:00+01:00");
   });
 
   it("rejects an incident with no sources", () => {

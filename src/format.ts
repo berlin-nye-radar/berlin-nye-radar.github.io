@@ -39,6 +39,14 @@ export const METRIC_LABEL: Record<string, string> = {
   fireworks_injured_ukb: "Firework injuries, UKB",
   fire_brigade_alerts_after_midnight: "Fire brigade alerts after midnight",
   fire_brigade_fires_first_two_hours: "Fires in the first two hours",
+  police_investigations: "Police investigations",
+  fire_brigade_operations_night: "Fire brigade operations",
+  rescue_service_operations_night: "Rescue service operations",
+  firefighters_injured: "Firefighters injured",
+  fire_brigade_violence_reports: "Violence against fire brigade",
+  fireworks_injured_charite: "Firework injuries, Charité",
+  deaths_berlin: "Deaths",
+  pyrotechnics_seized_before_nye: "Pyrotechnics seized before NYE",
 };
 
 export function formatTotalValue(value: number | null, qualifier: string): string {

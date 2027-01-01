@@ -5,8 +5,8 @@
     "end": "2027-01-01T06:00:00+01:00",
     "timezone": "Europe/Berlin"
   },
-  "as_of": "2027-01-01T03:37:00+01:00",
-  "note": "Interim figures published during the night. The official morning balance from police and the fire brigade was not yet published as of about 03:37. Figures cover different cut-off times and are not additive. Updated about 03:37: WELT (dpa) reported that police arrested at least 200 people during the New Year night and that the fire brigade responded to more than 600 fires in the first two hours of 2027. No officer was injured badly enough to have to stop duty.",
+  "as_of": "2027-01-01T14:55:00+01:00",
+  "note": "Official balances published on 1 January: the police provisional balance (12:27) and the Berliner Feuerwehr Silvesterbilanz. Figures cover different cut-off times and are not additive. Police: 409 freedom-restricting and freedom-depriving measures, 294 investigations, 28 officers injured in the Silvester deployment plus eleven in regular duty. Fire brigade: 1,611 operations between 19:00 and 06:00, of which 647 fires and 915 rescue service operations. Updated about 14:55: interim overnight figures (at least 200 arrests, more than 240 fires, more than 600 fires in the first two hours) are kept for the timeline but superseded by the full-night balances.",
   "totals": [
     {
       "metric": "police_officers_deployed",
@@ -30,12 +30,12 @@
     },
     {
       "metric": "arrests",
-      "value": 200,
-      "qualifier": "at least",
-      "scope": "citywide during the New Year night, as reported by WELT (dpa) at 03:26, per police spokesperson; police had earlier reported more than 200 arrests before midnight",
+      "value": 409,
+      "qualifier": "exact",
+      "scope": "freedom-restricting and freedom-depriving measures (festgenommen / freiheitsbeschränkende und freiheitsentziehende Maßnahmen) citywide during the New Year night, per the police provisional balance of 1 Jan 12:27; Interior Senator Spranger gave the same figure as 409 Festnahmen. Interim overnight figures were about or at least 200.",
       "source": {
-        "name": "WELT (dpa)",
-        "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html"
+        "name": "Polizei Berlin, provisional balance",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php"
       }
     },
     {
@@ -70,12 +70,12 @@
     },
     {
       "metric": "fire_brigade_fires",
-      "value": 240,
-      "qualifier": "more than",
-      "scope": "fires attended during the NYE night and New Year morning, as of 01:48, per fire brigade website",
+      "value": 647,
+      "qualifier": "exact",
+      "scope": "fire incidents among the fire brigade's operations between 19:00 on 31 Dec and 06:00 on 1 Jan, per the Berliner Feuerwehr Silvesterbilanz",
       "source": {
-        "name": "rbb24 Silvester-Ticker",
-        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
+        "name": "Berliner Feuerwehr Silvesterbilanz",
+        "url": "https://www.berliner-feuerwehr.de/aktuelles/nachrichten/silvesterbilanz-der-berliner-feuerwehr-3-5626/"
       }
     },
     {
@@ -90,22 +90,22 @@
     },
     {
       "metric": "officers_injured",
-      "value": null,
-      "qualifier": "not yet reported",
-      "scope": "no count published as of about 03:37; a police spokesperson said no officer was injured badly enough to have to end their duty",
+      "value": 28,
+      "qualifier": "exact",
+      "scope": "police officers injured during the Silvester deployment, per the police provisional balance of 1 Jan 12:27; eleven further officers were injured in regular duty unrelated to Silvester. Most of the injured could continue duty.",
       "source": {
-        "name": "rbb24 Silvester-Ticker",
-        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
+        "name": "Polizei Berlin, provisional balance",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php"
       }
     },
     {
       "metric": "fireworks_injured_ukb",
-      "value": 2,
-      "qualifier": "exact",
-      "scope": "people treated for firework injuries at Unfallkrankenhaus Berlin during the Silvester day (daytime, before the night); six since fireworks sales began",
+      "value": 20,
+      "qualifier": "about",
+      "scope": "people treated for firework injuries at Unfallkrankenhaus Berlin during the Silvesternacht, ten of them seriously injured and admitted as inpatients; about 25 since fireworks sales began",
       "source": {
-        "name": "WELT (dpa)",
-        "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html"
+        "name": "Tagesspiegel (dpa)",
+        "url": "https://www.tagesspiegel.de/berlin/dpa-berliner-feuerwehr-ruckt-an-silvester-zu-mehr-als-tausend-einsatzen-aus-16472379.html"
       }
     },
     {
@@ -126,6 +126,86 @@
       "source": {
         "name": "WELT (dpa)",
         "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html"
+      }
+    },
+    {
+      "metric": "police_investigations",
+      "value": 294,
+      "qualifier": "exact",
+      "scope": "criminal investigations opened by police in connection with the New Year events, per the police provisional balance of 1 Jan 12:27; Interior Senator Spranger called them 294 Strafanzeigen so far",
+      "source": {
+        "name": "Polizei Berlin, provisional balance",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2027/pressemitteilung.1757361.php"
+      }
+    },
+    {
+      "metric": "fire_brigade_operations_night",
+      "value": 1611,
+      "qualifier": "exact",
+      "scope": "all fire brigade operations in Berlin between 19:00 on 31 Dec and 06:00 on 1 Jan, per the Berliner Feuerwehr Silvesterbilanz; 1,830 in the same period the previous year",
+      "source": {
+        "name": "Berliner Feuerwehr Silvesterbilanz",
+        "url": "https://www.berliner-feuerwehr.de/aktuelles/nachrichten/silvesterbilanz-der-berliner-feuerwehr-3-5626/"
+      }
+    },
+    {
+      "metric": "rescue_service_operations_night",
+      "value": 915,
+      "qualifier": "exact",
+      "scope": "rescue service operations among the 1,611 fire brigade operations between 19:00 and 06:00, per the Berliner Feuerwehr Silvesterbilanz",
+      "source": {
+        "name": "Berliner Feuerwehr Silvesterbilanz",
+        "url": "https://www.berliner-feuerwehr.de/aktuelles/nachrichten/silvesterbilanz-der-berliner-feuerwehr-3-5626/"
+      }
+    },
+    {
+      "metric": "firefighters_injured",
+      "value": 3,
+      "qualifier": "exact",
+      "scope": "fire brigade personnel injured during the Silvester deployment, per dpa citing the interior administration and the fire brigade; rbb24 reported one injured fire brigade member",
+      "source": {
+        "name": "SZ (dpa)",
+        "url": "https://www.sueddeutsche.de/panorama/jahreswechsel-bilanz-der-partynacht-409-festnahmen-294-strafanzeigen-dpa.urn-newsml-dpa-com-20090101-270101-930-227802"
+      }
+    },
+    {
+      "metric": "fire_brigade_violence_reports",
+      "value": 3,
+      "qualifier": "exact",
+      "scope": "reports of violence against fire brigade crews and vehicles up to 06:00 on 1 Jan, plus four reports of disruption, per the Berliner Feuerwehr Silvesterbilanz",
+      "source": {
+        "name": "Berliner Feuerwehr Silvesterbilanz",
+        "url": "https://www.berliner-feuerwehr.de/aktuelles/nachrichten/silvesterbilanz-der-berliner-feuerwehr-3-5626/"
+      }
+    },
+    {
+      "metric": "fireworks_injured_charite",
+      "value": 50,
+      "qualifier": "exact",
+      "scope": "people treated for firework accidents in Charité emergency departments during the Silvesternacht, 13 of them admitted and partly operated on, including 19 children and adolescents; 259 patients treated there in total",
+      "source": {
+        "name": "Tagesspiegel Liveblog",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html"
+      }
+    },
+    {
+      "metric": "deaths_berlin",
+      "value": 1,
+      "qualifier": "exact",
+      "scope": "deaths in Berlin linked to the night: the man who died after colliding with an M13 tram at S+U Frankfurter Allee at about 03:15; the firework death reported that morning was in Karstädt, Brandenburg",
+      "source": {
+        "name": "Berliner Feuerwehr Silvesterbilanz",
+        "url": "https://www.berliner-feuerwehr.de/aktuelles/nachrichten/silvesterbilanz-der-berliner-feuerwehr-3-5626/"
+      }
+    },
+    {
+      "metric": "pyrotechnics_seized_before_nye",
+      "value": 51400,
+      "qualifier": "about",
+      "scope": "pyrotechnic items confiscated in 288 checks before New Year's Eve, including more than 6,000 of category F4, per Interior Senator Spranger as reported by B.Z.; not a count of seizures during the night",
+      "source": {
+        "name": "B.Z.",
+        "url": "https://www.bz-berlin.de/berlin/berlin-silvesterbilanz-200-festnahmen-600-braende-6b374b301b31058e323d43a8"
       }
     }
   ]
