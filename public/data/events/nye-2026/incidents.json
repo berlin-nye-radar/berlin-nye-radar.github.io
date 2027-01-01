@@ -883,7 +883,7 @@
   {
     "id": "nye26-020",
     "title": "Speed camera blown up at Mehringdamm / Bergmannstraße in Kreuzberg",
-    "summary": "A speed camera at Mehringdamm corner Bergmannstraße in Kreuzberg was destroyed during New Year's Eve, according to an rbb reporter; videos had shown a firework exploding at the device. An X user reported the incident at 00:39 after seeing a TikTok livestream, and the earliest X copy found of the viral video was posted by @boersenbelfort at 01:44 (~119K views), https://x.com/boersenbelfort/status/2138798516503822498. NewsFokus, no separate author named, reposted it at 01:57 on 1 Jan 2027, captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\" (https://x.com/NewsFokus/status/2138801844193259580).",
+    "summary": "A speed camera at Mehringdamm corner Bergmannstraße in Kreuzberg was destroyed during New Year's Eve, according to an rbb reporter; videos had shown a firework exploding at the device. An X user reported the incident at 00:39 after seeing a TikTok livestream, and the earliest X copy found of the viral video was posted by @boersenbelfort at 01:44 (~244K views as of 07:40), https://x.com/boersenbelfort/status/2138798516503822498. NewsFokus, no separate author named, reposted it at 01:57 on 1 Jan 2027, captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\" (https://x.com/NewsFokus/status/2138801844193259580).",
     "category": "property_damage",
     "severity": 2,
     "status": "confirmed",
@@ -911,7 +911,7 @@
         "posted_at": "2027-01-01T02:54:00+01:00"
       },
       {
-        "name": "X user video (original viral post, ~119K views)",
+        "name": "X user video (original viral post, ~244K views as of 07:40)",
         "type": "social",
         "url": "https://x.com/boersenbelfort/status/2138798516503822498",
         "has_video": true,
