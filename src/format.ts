@@ -90,12 +90,12 @@ export function precisionLabel(precision: Incident["location"]["precision"]): st
 }
 
 export function unconfirmedReason(summary: string): string | null {
-  const match = summary.match(/Unconfirmed:\s*(.+?)(?=\s+[A-Z]|$)/);
-  return match ? match[1].trim().replace(/\.$/, "") + "." : null;
+  const match = summary.match(/Unconfirmed:\s*(.+?\.)(?:\s|$)/);
+  return match ? match[1].trim() : null;
 }
 
 export function summaryWithoutUnconfirmedNote(summary: string): string {
-  return summary.replace(/\s*Unconfirmed:\s*.+?(?=\s+[A-Z]|$)/, "").replace(/\s+/g, " ").trim();
+  return summary.replace(/\s*Unconfirmed:\s*.+?\.(?:\s+|$)/, " ").replace(/\s+/g, " ").trim();
 }
 
 export function timePrecisionLabel(precision: Incident["time_precision"]): string {

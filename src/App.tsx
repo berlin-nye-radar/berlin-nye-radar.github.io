@@ -501,8 +501,8 @@ export function App() {
             </p>
             <p>
               Confirmed incidents are those reported by an official source — Polizei Berlin or Berliner Feuerwehr — or by at least one
-              established news outlet. Unconfirmed incidents are social posts with a specific place and time. They sit on a separate grey
-              layer.
+              established news outlet. Unconfirmed incidents are social posts from X or Reddit with a specific place and time. They sit on
+              a separate grey layer.
             </p>
             <p>
               When a confirmed report matches a social post in the same area, within about 45 minutes, and of the same type, the social
