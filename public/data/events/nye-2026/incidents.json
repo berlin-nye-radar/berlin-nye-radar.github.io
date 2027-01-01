@@ -435,6 +435,13 @@
         "url": "https://x.com/janahermann_/status/2138760597747446022",
         "has_video": true,
         "posted_at": "2026-12-31T23:13:00+01:00"
+      },
+      {
+        "name": "Junge Freiheit on X (video)",
+        "type": "social",
+        "url": "https://x.com/jungefreiheit/status/2138775600525640026",
+        "has_video": true,
+        "posted_at": "2027-01-01T00:13:34+01:00"
       }
     ]
   },
@@ -854,19 +861,19 @@
   },
   {
     "id": "nye26-020",
-    "title": "Speed camera blown up in Kreuzberg (unconfirmed)",
-    "summary": "A viral X video posted at 01:44 shows a speed camera being blown up. NewsFokus, no separate author named, reposted it at 01:57 on 1 Jan 2027, captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\" (https://x.com/NewsFokus/status/2138801844193259580). Unconfirmed: no official or media report yet, and the exact street is not given.",
+    "title": "Speed camera blown up at Mehringdamm / Bergmannstraße in Kreuzberg",
+    "summary": "A speed camera at Mehringdamm corner Bergmannstraße in Kreuzberg was destroyed during New Year's Eve, according to an rbb reporter; videos had shown a firework exploding at the device. An X user reported the incident at 00:39 after seeing a TikTok livestream, and the earliest X copy found of the viral video was posted by @boersenbelfort at 01:44 (~119K views), https://x.com/boersenbelfort/status/2138798516503822498. NewsFokus, no separate author named, reposted it at 01:57 on 1 Jan 2027, captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\" (https://x.com/NewsFokus/status/2138801844193259580).",
     "category": "property_damage",
     "severity": 2,
-    "status": "unconfirmed",
-    "time": "2027-01-01T01:40:00+01:00",
+    "status": "confirmed",
+    "time": "2027-01-01T00:38:00+01:00",
     "time_precision": "approx",
     "location": {
-      "label": "Kreuzberg (no street given)",
+      "label": "Mehringdamm / Bergmannstraße, Kreuzberg",
       "district": "Friedrichshain-Kreuzberg",
-      "lat": 52.4976443,
-      "lng": 13.411914,
-      "precision": "district"
+      "lat": 52.4902639,
+      "lng": 13.3864129,
+      "precision": "street"
     },
     "casualties": {
       "injured": 0,
@@ -876,7 +883,14 @@
     },
     "sources": [
       {
-        "name": "X user video (original viral post, ~73K views)",
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T02:54:00+01:00"
+      },
+      {
+        "name": "X user video (original viral post, ~119K views)",
         "type": "social",
         "url": "https://x.com/boersenbelfort/status/2138798516503822498",
         "has_video": true,
@@ -888,6 +902,34 @@
         "url": "https://x.com/NewsFokus/status/2138801844193259580",
         "has_video": true,
         "posted_at": "2027-01-01T01:57:51+01:00"
+      },
+      {
+        "name": "RadioGenoa on X (video)",
+        "type": "social",
+        "url": "https://x.com/RadioGenoa/status/2138817130904572293",
+        "has_video": true,
+        "posted_at": "2027-01-01T02:58:35+01:00"
+      },
+      {
+        "name": "Junge Freiheit on X (video)",
+        "type": "social",
+        "url": "https://x.com/jungefreiheit/status/2138815213491392938",
+        "has_video": true,
+        "posted_at": "2027-01-01T02:50:58+01:00"
+      },
+      {
+        "name": "X user post",
+        "type": "social",
+        "url": "https://x.com/Marc1892/status/2138782091240144994",
+        "has_video": false,
+        "posted_at": "2027-01-01T00:39:21+01:00"
+      },
+      {
+        "name": "X user post (photo)",
+        "type": "social",
+        "url": "https://x.com/yungfuze1/status/2138785516854165637",
+        "has_video": false,
+        "posted_at": "2027-01-01T00:52:58+01:00"
       }
     ]
   },
@@ -1005,6 +1047,13 @@
         "url": "https://www.sueddeutsche.de/panorama/silvester-berliner-polizei-kugelbomben-von-dach-abgeschossen-dpa.urn-newsml-dpa-com-20090101-270101-930-225357",
         "has_video": false,
         "posted_at": "2027-01-01T02:26:00+01:00"
+      },
+      {
+        "name": "WELT (dpa)",
+        "type": "media",
+        "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T03:26:42+01:00"
       }
     ]
   },
@@ -1044,6 +1093,13 @@
         "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
         "has_video": false,
         "posted_at": "2027-01-01T02:29:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T03:12:48+01:00"
       }
     ]
   },
@@ -1108,6 +1164,13 @@
         "url": "https://x.com/PolizeiBerlin_E/status/2138813872232407214",
         "has_video": false,
         "posted_at": "2027-01-01T02:45:39+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T03:12:48+01:00"
       }
     ]
   }

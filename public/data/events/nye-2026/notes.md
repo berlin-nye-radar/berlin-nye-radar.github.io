@@ -1,7 +1,7 @@
 # Berlin NYE 2026/27 incident data: notes
 
-Updated 1 Jan 2027, about 03:08 (Europe/Berlin). Window: 31 Dec 2026 18:00 to 1 Jan 2027 06:00.
-Current count: 25 incidents, 21 confirmed and 4 unconfirmed. Earlier pass notes below are kept as the research record.
+Updated 1 Jan 2027, about 03:37 (Europe/Berlin). Window: 31 Dec 2026 18:00 to 1 Jan 2027 06:00.
+Current count: 25 incidents, 22 confirmed and 3 unconfirmed. Earlier pass notes below are kept as the research record.
 
 ## Official sources (second pass)
 - @PolizeiBerlin_E: 11 distinct posts from 18:58 on 31 Dec to 00:52 on 1 Jan (plus edited earlier versions of three of them). Nothing new after 00:52 as of about 02:10.
@@ -60,13 +60,16 @@ Incidents are located in Neukölln, Friedrichshain-Kreuzberg, Mitte (including G
 
 ## Likely to change with the morning reports
 - Official totals: arrests, injured officers and firefighters, injured civilians, full-night call-outs.
-- Confirmation or location of the Sonnenallee balcony fire, the Kreuzberg speed camera, the Hasenheide fire, the Zehlendorf bus report and the senior-home claim.
+- Confirmation or location of the Sonnenallee balcony fire, the Hasenheide fire, the Zehlendorf bus report and the senior-home claim.
 - Cause and injuries in the Adlershof crash and the Böhmische Straße fire.
 - Details of the Brunnenstraße disturbances.
-- Incidents between about 03:08 and 06:00.
+- Incidents between about 03:37 and 06:00.
 
 ## 03:08 update
 Added confirmed incidents from police and news reports after 02:00: Kugelbomben on Alt-Moabit, Kugelbomben seized on Potsdamer Straße, five cars on fire on Kinzigstraße, and a blank-firing gun on Knaackstraße. Updated Böhmische Straße, Adlershof and the Tempelhof supermarket fire with later official and news details. Interim figures now include more than 200 arrests before midnight and more than 160 fire-brigade alerts in the first half hour of 2027. Later @PolizeiBerlin_E posts after 00:52 are the sources for the Alt-Moabit, Potsdamer Straße and Knaackstraße incidents. The four unconfirmed items are unchanged. nye26-020 still cites the original viral X post as its first source.
+
+## 03:37 update
+nye26-020 is now confirmed. The rbb24 Silvester-Ticker, rbb reporter not named, 1 Jan 2027, 02:54 CET, https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html, places the destroyed speed camera at Mehringdamm corner Bergmannstraße. The incident time is about 00:38. The original viral video remains the first video source: https://x.com/boersenbelfort/status/2138798516503822498, posted 01:44. NewsFokus, no separate author named, reposted it at 01:57 on 1 Jan 2027, captioned "Berlin Kreuzberg: Blitzer wird in die Luft gejagt" (https://x.com/NewsFokus/status/2138801844193259580). Later video copies from RadioGenoa and Junge Freiheit, and earlier X posts from 00:39 and 00:52, are attached as further sources. WELT (dpa), no named reporter, 1 Jan 2027, 03:26 CET, https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html, reported at least 200 arrests during the night and more than 600 fire-brigade fires in the first two hours of 2027. Those figures stay separate from the earlier cut-offs. The three remaining unconfirmed items are nye26-019, nye26-021 and nye26-022.
 
 
 ## Reddit pass (02:17, logged-in browser)

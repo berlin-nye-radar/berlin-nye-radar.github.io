@@ -5,8 +5,8 @@
     "end": "2027-01-01T06:00:00+01:00",
     "timezone": "Europe/Berlin"
   },
-  "as_of": "2027-01-01T03:08:00+01:00",
-  "note": "Interim figures published during the night. The official morning balance from police and the fire brigade was not yet published as of about 03:08. Figures cover different cut-off times and are not additive. Updated about 03:08: police said more than 200 people had been arrested before midnight, and that no officer was injured badly enough to have to stop duty. Arrest figures for after midnight were not yet available around 02:45.",
+  "as_of": "2027-01-01T03:37:00+01:00",
+  "note": "Interim figures published during the night. The official morning balance from police and the fire brigade was not yet published as of about 03:37. Figures cover different cut-off times and are not additive. Updated about 03:37: WELT (dpa) reported that police arrested at least 200 people during the New Year night and that the fire brigade responded to more than 600 fires in the first two hours of 2027. No officer was injured badly enough to have to stop duty.",
   "totals": [
     {
       "metric": "police_officers_deployed",
@@ -31,11 +31,11 @@
     {
       "metric": "arrests",
       "value": 200,
-      "qualifier": "more than",
-      "scope": "citywide, before midnight on 31 Dec, per police spokesperson; figures for after midnight were not yet available around 02:45",
+      "qualifier": "at least",
+      "scope": "citywide during the New Year night, as reported by WELT (dpa) at 03:26, per police spokesperson; police had earlier reported more than 200 arrests before midnight",
       "source": {
-        "name": "rbb24 Silvester-Ticker",
-        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
+        "name": "WELT (dpa)",
+        "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html"
       }
     },
     {
@@ -92,7 +92,7 @@
       "metric": "officers_injured",
       "value": null,
       "qualifier": "not yet reported",
-      "scope": "no count published as of about 03:08; a police spokesperson said no officer was injured badly enough to have to end their duty",
+      "scope": "no count published as of about 03:37; a police spokesperson said no officer was injured badly enough to have to end their duty",
       "source": {
         "name": "rbb24 Silvester-Ticker",
         "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
@@ -116,6 +116,16 @@
       "source": {
         "name": "rbb24 Silvester-Ticker",
         "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
+      }
+    },
+    {
+      "metric": "fire_brigade_fires_first_two_hours",
+      "value": 600,
+      "qualifier": "more than",
+      "scope": "fires attended by the fire brigade in the first two hours of 2027, as reported by WELT (dpa) at 03:26",
+      "source": {
+        "name": "WELT (dpa)",
+        "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html"
       }
     }
   ]

@@ -171,7 +171,7 @@ export function App() {
           <span>SILVESTER 2026/27</span>
         </div>
         <div className="topbar-center">
-          <span className="live-flag">COVERAGE TO ~03:08</span>
+          <span className="live-flag">COVERAGE TO ~03:37</span>
           <span className="topbar-meta">REPLAY 31 DEC 18:00 → 01 JAN 06:00 CET</span>
         </div>
         <div className="topbar-right">
@@ -184,7 +184,7 @@ export function App() {
 
       <div className="coverage-banner">
         Interim record as of {formatBerlinTime(dataset.summary.as_of, true)} CET. Coverage currently
-        runs to about 03:08 and will be updated after the morning police and fire brigade reports.
+        runs to about 03:37 and will be updated after the morning police and fire brigade reports.
       </div>
 
       <div className="workspace">
@@ -538,8 +538,8 @@ export function App() {
               </button>
             </header>
             <p>
-              Coverage currently runs to about 03:08 on 1 January 2027. The map will be updated
-              after the morning police and fire brigade reports. Later incidents between 03:08 and
+              Coverage currently runs to about 03:37 on 1 January 2027. The map will be updated
+              after the morning police and fire brigade reports. Later incidents between 03:37 and
               06:00 are not yet covered.
             </p>
             <p>
@@ -555,9 +555,9 @@ export function App() {
             </p>
             <p>
               Night-wide figures are interim and use different cut-off times. The fire brigade
-              reported 259 fire call-outs up to midnight, and separately more than 240 fires
-              attended as of 01:48. Those figures are shown with their times and sources. They are
-              not merged.
+              reported 259 fire call-outs up to midnight, separately more than 240 fires attended as
+              of 01:48, and separately more than 600 fires in the first two hours of 2027. Those
+              figures are shown with their times and sources. They are not merged.
             </p>
             <p>
               Locations may be approximate. District-only reports are drawn as a wide circle, not a
