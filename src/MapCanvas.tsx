@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { Map, setWorkerUrl, type GeoJSONSource, type MapLayerMouseEvent } from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
+import { assetUrl } from "./assetUrl";
 import type { Incident } from "./schema";
 import { incidentTone } from "./format";
 
@@ -72,7 +73,7 @@ export function MapCanvas({
 
     const map = new Map({
       container,
-      style: "/geo/dark-style.json",
+      style: assetUrl("/geo/dark-style.json"),
       center: BERLIN_CENTER,
       zoom: window.innerWidth < 900 ? 10.15 : 10.72,
       minZoom: 9.4,
@@ -99,8 +100,11 @@ export function MapCanvas({
     observer.observe(container);
     map.on("load", () => {
       map.resize();
-      map.addSource("bezirke", { type: "geojson", data: "/geo/bezirke.geojson" });
-      map.addSource("bezirk-labels", { type: "geojson", data: "/geo/bezirk-labels.geojson" });
+      map.addSource("bezirke", { type: "geojson", data: assetUrl("/geo/bezirke.geojson") });
+      map.addSource("bezirk-labels", {
+        type: "geojson",
+        data: assetUrl("/geo/bezirk-labels.geojson"),
+      });
       map.addSource("incidents", {
         type: "geojson",
         data: toFeatureCollection(incidentsRef.current, visibleRef.current, pulseRef.current),

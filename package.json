@@ -4,6 +4,7 @@
   "license": "MIT",
   "version": "0.1.0",
   "description": "Static bird's-eye map of located incidents from Berlin's New Year's Eve.",
+  "homepage": "https://michaelwond.github.io/berlin-nye-tracker/",
   "type": "module",
   "engines": {
     "node": ">=22"

@@ -1,3 +1,4 @@
+import { assetUrl } from "./assetUrl";
 import {
   incidentsSchema,
   manifestSchema,
@@ -23,9 +24,11 @@ async function readJson(path: string): Promise<unknown> {
 }
 
 export async function loadDataset(): Promise<Dataset> {
-  const manifest = manifestSchema.parse(await readJson("/data/events/nye-2026/manifest.json"));
-  const incidents = incidentsSchema.parse(await readJson(manifest.incidentsPath));
-  const summary = summarySchema.parse(await readJson(manifest.summaryPath));
+  const manifest = manifestSchema.parse(
+    await readJson(assetUrl("/data/events/nye-2026/manifest.json")),
+  );
+  const incidents = incidentsSchema.parse(await readJson(assetUrl(manifest.incidentsPath)));
+  const summary = summarySchema.parse(await readJson(assetUrl(manifest.summaryPath)));
   incidents.sort((a, b) => Date.parse(a.time) - Date.parse(b.time));
   return { manifest, incidents, summary };
 }

@@ -4,7 +4,7 @@ A static bird's-eye map of located incidents from Berlin's New Year's Eve, curre
 
 ![Berlin Silvester incident map](docs/tracker.png)
 
-Live demo: not published yet.
+Live demo: https://michaelwond.github.io/berlin-nye-tracker/
 
 ## Features
 
