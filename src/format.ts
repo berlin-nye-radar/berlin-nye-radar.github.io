@@ -37,6 +37,7 @@ export const METRIC_LABEL: Record<string, string> = {
   rescue_service_deployments: "Rescue deployments",
   officers_injured: "Officers injured",
   fireworks_injured_ukb: "Firework injuries, UKB",
+  fire_brigade_alerts_after_midnight: "Fire brigade alerts after midnight",
 };
 
 export function formatTotalValue(value: number | null, qualifier: string): string {

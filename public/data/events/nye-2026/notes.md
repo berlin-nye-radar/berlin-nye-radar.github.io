@@ -1,7 +1,7 @@
 # Berlin NYE 2026/27 incident data: notes
 
-Second pass, 1 Jan 2027, about 02:15 (Europe/Berlin). Window: 31 Dec 2026 18:00 to 1 Jan 2027 06:00.
-Current count: 21 incidents, 17 confirmed and 4 unconfirmed.
+Updated 1 Jan 2027, about 03:08 (Europe/Berlin). Window: 31 Dec 2026 18:00 to 1 Jan 2027 06:00.
+Current count: 25 incidents, 21 confirmed and 4 unconfirmed. Earlier pass notes below are kept as the research record.
 
 ## Official sources (second pass)
 - @PolizeiBerlin_E: 11 distinct posts from 18:58 on 31 Dec to 00:52 on 1 Jan (plus edited earlier versions of three of them). Nothing new after 00:52 as of about 02:10.
@@ -49,7 +49,7 @@ All direct access failed:
 - The first Reddit pass found no usable items. A later logged-in browser pass is recorded below.
 
 ## District coverage
-Incidents are located in Neukölln, Friedrichshain-Kreuzberg, Mitte (including Gesundbrunnen), Tempelhof-Schöneberg, Lichtenberg, Treptow-Köpenick and Steglitz-Zehlendorf. No located incidents were found in Spandau, Pankow, Reinickendorf, Charlottenburg-Wilmersdorf or Marzahn-Hellersdorf. Social clips from Spandau, Marzahn and Charlottenburg showed celebrations or general remarks, not incidents.
+Incidents are located in Neukölln, Friedrichshain-Kreuzberg, Mitte (including Gesundbrunnen and Moabit), Tempelhof-Schöneberg, Lichtenberg, Treptow-Köpenick, Steglitz-Zehlendorf and Pankow. No located incidents were found in Spandau, Reinickendorf, Charlottenburg-Wilmersdorf or Marzahn-Hellersdorf. Social clips from Spandau, Marzahn and Charlottenburg showed celebrations or general remarks, not incidents.
 
 ## Excluded
 - Dieselstraße, Neukölln, about 17:00: before the 18:00 window.
@@ -63,7 +63,10 @@ Incidents are located in Neukölln, Friedrichshain-Kreuzberg, Mitte (including G
 - Confirmation or location of the Sonnenallee balcony fire, the Kreuzberg speed camera, the Hasenheide fire, the Zehlendorf bus report and the senior-home claim.
 - Cause and injuries in the Adlershof crash and the Böhmische Straße fire.
 - Details of the Brunnenstraße disturbances.
-- Incidents between about 02:00 and 06:00.
+- Incidents between about 03:08 and 06:00.
+
+## 03:08 update
+Added confirmed incidents from police and news reports after 02:00: Kugelbomben on Alt-Moabit, Kugelbomben seized on Potsdamer Straße, five cars on fire on Kinzigstraße, and a blank-firing gun on Knaackstraße. Updated Böhmische Straße, Adlershof and the Tempelhof supermarket fire with later official and news details. Interim figures now include more than 200 arrests before midnight and more than 160 fire-brigade alerts in the first half hour of 2027. Later @PolizeiBerlin_E posts after 00:52 are the sources for the Alt-Moabit, Potsdamer Straße and Knaackstraße incidents. The four unconfirmed items are unchanged. nye26-020 still cites the original viral X post as its first source.
 
 
 ## Reddit pass (02:17, logged-in browser)

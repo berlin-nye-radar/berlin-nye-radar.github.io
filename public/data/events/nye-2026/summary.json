@@ -5,8 +5,8 @@
     "end": "2027-01-01T06:00:00+01:00",
     "timezone": "Europe/Berlin"
   },
-  "as_of": "2027-01-01T02:15:00+01:00",
-  "note": "Interim figures published during the night. The official morning balance from police and the fire brigade was not yet published as of about 02:15. Figures cover different cut-off times and are not additive. Re-checked on the second pass: no newer official totals found.",
+  "as_of": "2027-01-01T03:08:00+01:00",
+  "note": "Interim figures published during the night. The official morning balance from police and the fire brigade was not yet published as of about 03:08. Figures cover different cut-off times and are not additive. Updated about 03:08: police said more than 200 people had been arrested before midnight, and that no officer was injured badly enough to have to stop duty. Arrest figures for after midnight were not yet available around 02:45.",
   "totals": [
     {
       "metric": "police_officers_deployed",
@@ -31,11 +31,11 @@
     {
       "metric": "arrests",
       "value": 200,
-      "qualifier": "about",
-      "scope": "citywide, by about 23:50 on 31 Dec, per police spokesperson",
+      "qualifier": "more than",
+      "scope": "citywide, before midnight on 31 Dec, per police spokesperson; figures for after midnight were not yet available around 02:45",
       "source": {
-        "name": "Berliner Zeitung Silvester-Liveticker",
-        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669"
+        "name": "rbb24 Silvester-Ticker",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
       }
     },
     {
@@ -92,8 +92,11 @@
       "metric": "officers_injured",
       "value": null,
       "qualifier": "not yet reported",
-      "scope": "no figure published as of 02:00",
-      "source": null
+      "scope": "no count published as of about 03:08; a police spokesperson said no officer was injured badly enough to have to end their duty",
+      "source": {
+        "name": "rbb24 Silvester-Ticker",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
+      }
     },
     {
       "metric": "fireworks_injured_ukb",
@@ -103,6 +106,16 @@
       "source": {
         "name": "WELT (dpa)",
         "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html"
+      }
+    },
+    {
+      "metric": "fire_brigade_alerts_after_midnight",
+      "value": 160,
+      "qualifier": "more than",
+      "scope": "alerts received by the fire brigade in the first roughly 30 minutes of 2027, per fire brigade spokesperson",
+      "source": {
+        "name": "rbb24 Silvester-Ticker",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
       }
     }
   ]

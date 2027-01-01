@@ -174,7 +174,7 @@ export function App() {
           <span>SILVESTER 2026/27</span>
         </div>
         <div className="topbar-center">
-          <span className="live-flag">COVERAGE TO ~02:00</span>
+          <span className="live-flag">COVERAGE TO ~03:08</span>
           <span className="topbar-meta">REPLAY 31 DEC 18:00 → 01 JAN 06:00 CET</span>
         </div>
         <div className="topbar-right">
@@ -186,7 +186,7 @@ export function App() {
       </header>
 
       <div className="coverage-banner">
-        Interim record as of {formatBerlinTime(dataset.summary.as_of, true)} CET. Coverage currently runs to about 02:00 and will be
+        Interim record as of {formatBerlinTime(dataset.summary.as_of, true)} CET. Coverage currently runs to about 03:08 and will be
         updated after the morning police and fire brigade reports.
       </div>
 
@@ -496,8 +496,8 @@ export function App() {
               </button>
             </header>
             <p>
-              Coverage currently runs to about 02:00 on 1 January 2027. The map will be updated after the morning police and fire
-              brigade reports. Later incidents between 02:00 and 06:00 are not yet covered.
+              Coverage currently runs to about 03:08 on 1 January 2027. The map will be updated after the morning police and fire
+              brigade reports. Later incidents between 03:08 and 06:00 are not yet covered.
             </p>
             <p>
               Confirmed incidents are those reported by an official source — Polizei Berlin or Berliner Feuerwehr — or by at least one
