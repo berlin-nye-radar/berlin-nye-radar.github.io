@@ -74,3 +74,6 @@ nye26-020 is now confirmed. The rbb24 Silvester-Ticker, rbb reporter not named, 
 
 ## Reddit pass (02:17, logged-in browser)
 Scanned 30 posts and 339 comments across r/berlin and r/de. Two usable items added as unconfirmed: nye26-021 (fire near Sputnik Kino, Hasenheide) and nye26-022 (fireworks at a double-decker bus, Zehlendorf). Excluded general noise, prior-year stories, and unlocated reports.
+
+## 04:41 update
+nye26-014 is updated from the Berliner Feuerwehr operations report "Brandbekämpfung in Fennpfuhl", 31 Dec 2026, 22:56, https://www.berliner-feuerwehr.de/aktuelles/einsaetze/brandbekaempfung-in-fennpfuhl-5624/. The cellar fire was on Landsberger Allee in Fennpfuhl. The fire brigade reported 15 people checked by rescue services and four taken to hospital with light injuries, revising the earlier report that apparently nobody had been injured. The Tagesspiegel liveblog source and the PolReporter photo source stay attached.

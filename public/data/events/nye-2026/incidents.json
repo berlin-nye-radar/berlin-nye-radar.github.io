@@ -572,21 +572,21 @@
   {
     "id": "nye26-014",
     "title": "Cellar fire on Landsberger Allee, stairwells filled with smoke",
-    "summary": "Before midnight the fire brigade was called to a cellar fire on Landsberger Allee in Lichtenberg. Three stairwells filled with smoke and some smoke entered apartments. Four people were checked by rescue crews; apparently nobody was injured.",
+    "summary": "At about 22:56 on New Year's Eve, the fire brigade was called to a cellar fire in an eleven-storey residential building on Landsberger Allee in Fennpfuhl, Lichtenberg, where several spots in the cellar were burning. Smoke spread into several stairwells and some smoke entered apartments; 61 fire brigade personnel were deployed and police took over to investigate the cause. The fire brigade reported that 15 people were checked by rescue services and four were taken to hospital with light injuries, revising the earlier report that apparently nobody had been injured.",
     "category": "fire",
-    "severity": 2,
+    "severity": 3,
     "status": "confirmed",
-    "time": "2026-12-31T23:30:00+01:00",
+    "time": "2026-12-31T22:56:00+01:00",
     "time_precision": "approx",
     "location": {
-      "label": "Landsberger Allee, Lichtenberg",
+      "label": "Landsberger Allee, Fennpfuhl, Lichtenberg",
       "district": "Lichtenberg",
-      "lat": 52.5340778,
-      "lng": 13.492516,
+      "lat": 52.5329127,
+      "lng": 13.4759403,
       "precision": "street"
     },
     "casualties": {
-      "injured": 0,
+      "injured": 4,
       "officers_injured": 0,
       "deaths": 0,
       "arrests": 0
@@ -605,6 +605,13 @@
         "url": "https://x.com/PolReporter/status/2138827075691937915",
         "has_video": false,
         "posted_at": "2027-01-01T03:38:06+01:00"
+      },
+      {
+        "name": "Berliner Feuerwehr",
+        "type": "official",
+        "url": "https://www.berliner-feuerwehr.de/aktuelles/einsaetze/brandbekaempfung-in-fennpfuhl-5624/",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:56:00+01:00"
       }
     ]
   },
