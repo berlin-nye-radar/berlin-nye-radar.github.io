@@ -1,0 +1,31 @@
+{
+  "event": "nye-2026",
+  "title": "Silvester 2026/27",
+  "dataset": "sample",
+  "last_updated": "2027-01-01T06:30:00+01:00",
+  "note": "SAMPLE DATA. These night-wide figures are placeholders for layout only. They are not official police or fire-brigade tallies.",
+  "official_totals": {
+    "arrests": 12,
+    "injured": 9,
+    "officers_injured": 4,
+    "deaths": 0,
+    "fire_brigade_callouts": 18,
+    "fires": 7
+  },
+  "sources": [
+    {
+      "name": "Sample Polizei Berlin tally",
+      "type": "official",
+      "url": "https://example.com/sample/nye26/police-night-tally",
+      "has_video": false,
+      "posted_at": "2027-01-01T08:00:00+01:00"
+    },
+    {
+      "name": "Sample Berliner Feuerwehr tally",
+      "type": "official",
+      "url": "https://example.com/sample/nye26/fire-night-tally",
+      "has_video": false,
+      "posted_at": "2027-01-01T08:10:00+01:00"
+    }
+  ]
+}

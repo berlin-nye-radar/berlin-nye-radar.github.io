@@ -1,0 +1,109 @@
+{
+  "event": "Berlin Silvester 2026/27",
+  "window": {
+    "start": "2026-12-31T18:00:00+01:00",
+    "end": "2027-01-01T06:00:00+01:00",
+    "timezone": "Europe/Berlin"
+  },
+  "as_of": "2027-01-01T02:15:00+01:00",
+  "note": "Interim figures published during the night. The official morning balance from police and the fire brigade was not yet published as of about 02:15. Figures cover different cut-off times and are not additive. Re-checked on the second pass: no newer official totals found.",
+  "totals": [
+    {
+      "metric": "police_officers_deployed",
+      "value": 4000,
+      "qualifier": "about",
+      "scope": "planned deployment for the night",
+      "source": {
+        "name": "Polizei Berlin Einsatz",
+        "url": "https://x.com/PolizeiBerlin_E/status/2138696319229112555"
+      }
+    },
+    {
+      "metric": "fire_brigade_personnel_deployed",
+      "value": 1530,
+      "qualifier": "exact",
+      "scope": "evening statement by the interior senator",
+      "source": {
+        "name": "rbb24 Silvester-Ticker",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
+      }
+    },
+    {
+      "metric": "arrests",
+      "value": 200,
+      "qualifier": "about",
+      "scope": "citywide, by about 23:50 on 31 Dec, per police spokesperson",
+      "source": {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669"
+      }
+    },
+    {
+      "metric": "fire_brigade_fire_callouts",
+      "value": 259,
+      "qualifier": "exact",
+      "scope": "fire call-outs on 31 Dec up to midnight, per fire brigade spokesperson",
+      "source": {
+        "name": "Tagesspiegel Liveblog",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html"
+      }
+    },
+    {
+      "metric": "rescue_service_alerts",
+      "value": 1412,
+      "qualifier": "exact",
+      "scope": "up to midnight, per fire brigade spokesperson",
+      "source": {
+        "name": "Tagesspiegel Liveblog",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html"
+      }
+    },
+    {
+      "metric": "technical_assistance_callouts",
+      "value": 71,
+      "qualifier": "exact",
+      "scope": "up to midnight, per fire brigade spokesperson",
+      "source": {
+        "name": "Tagesspiegel Liveblog",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html"
+      }
+    },
+    {
+      "metric": "fire_brigade_fires",
+      "value": 240,
+      "qualifier": "more than",
+      "scope": "fires attended during the NYE night and New Year morning, as of 01:48, per fire brigade website",
+      "source": {
+        "name": "rbb24 Silvester-Ticker",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
+      }
+    },
+    {
+      "metric": "rescue_service_deployments",
+      "value": 215,
+      "qualifier": "about",
+      "scope": "as of 01:48, per fire brigade website",
+      "source": {
+        "name": "rbb24 Silvester-Ticker",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
+      }
+    },
+    {
+      "metric": "officers_injured",
+      "value": null,
+      "qualifier": "not yet reported",
+      "scope": "no figure published as of 02:00",
+      "source": null
+    },
+    {
+      "metric": "fireworks_injured_ukb",
+      "value": 2,
+      "qualifier": "exact",
+      "scope": "people treated for firework injuries at Unfallkrankenhaus Berlin during the Silvester day (daytime, before the night); six since fireworks sales began",
+      "source": {
+        "name": "WELT (dpa)",
+        "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html"
+      }
+    }
+  ]
+}

@@ -1,0 +1,857 @@
+[
+  {
+    "id": "nye26-002",
+    "title": "Two arrests and fireworks thrown at \"Gen Z regelt\" demonstration",
+    "summary": "During the \"Gen Z regelt\" demonstration, which marched from Frankfurter Tor through Friedrichshain, police arrested two people at about 19:30 and reported that fireworks were thrown. Police later described the march as having passed without notable incidents.",
+    "category": "arrest",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2026-12-31T19:30:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Frankfurter Tor, Friedrichshain",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.5158121,
+      "lng": 13.4540029,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 2
+    },
+    "sources": [
+      {
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T21:54:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2026-12-31T19:50:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-001",
+    "title": "Two boys found with homemade explosive device",
+    "summary": "Plainclothes officers stopped a 13-year-old and a 14-year-old on Bülowstraße in Schöneberg at about 19:45 who had tied F3 firecrackers to a petrol bottle. The device was seized before it could be lit, and both boys were handed over to their parents.",
+    "category": "other",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2026-12-31T19:45:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Bülowstraße, Schöneberg",
+      "district": "Tempelhof-Schöneberg",
+      "lat": 52.4985598,
+      "lng": 13.3579472,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin Einsatz",
+        "type": "official",
+        "url": "https://x.com/PolizeiBerlin_E/status/2138728885894185195",
+        "has_video": true,
+        "posted_at": "2026-12-31T21:07:56+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:19:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2026-12-31T21:45:00+01:00"
+      },
+      {
+        "name": "B.Z.",
+        "type": "media",
+        "url": "https://www.bz-berlin.de/berlin/silvester-in-berlin-5500-einsatzkraefte-gesperrte-u-bahnhoefe-6b36aeb8a11b8fcd31850996",
+        "has_video": false,
+        "posted_at": "2027-01-01T01:35:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-007",
+    "title": "High-rise apartment fire in Gropiusstadt",
+    "summary": "Berliner Zeitung reported, citing Bild, the first apartment fire of the night in Neukölln, on the 13th floor of a building in Gropiusstadt, with 28 firefighters on scene. It was not confirmed whether fireworks caused it.",
+    "category": "fire",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T22:00:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Gropiusstadt, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4249493,
+      "lng": 13.466183,
+      "precision": "district"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:14:00+01:00"
+      },
+      {
+        "name": "X user video",
+        "type": "social",
+        "url": "https://x.com/AldousHuxIey/status/2138755290107683171",
+        "has_video": true,
+        "posted_at": "2026-12-31T22:52:51+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-006",
+    "title": "Passers-by on Hermannplatz targeted with fireworks",
+    "summary": "A Berliner Zeitung reporter on Hermannplatz in Neukölln reported that people were deliberately firing fireworks at passers-by, and that she herself was targeted. A Tagesspiegel reporter later described fireworks exploding on the street and hitting building walls around midnight.",
+    "category": "assault",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T22:10:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Hermannplatz, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4870894,
+      "lng": 13.4248023,
+      "precision": "exact"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": true,
+        "posted_at": "2026-12-31T22:30:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung reporter on X",
+        "type": "media",
+        "url": "https://x.com/CarolaTunk/status/2138745177305186706",
+        "has_video": true,
+        "posted_at": "2026-12-31T22:12:40+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:04:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-004",
+    "title": "Fireworks fired from a car at groups of people",
+    "summary": "Plainclothes officers spotted a car in the area of Sonnenallee and Hermannplatz from which fireworks were fired at groups of people. A riot-police unit stopped the car on Urbanstraße in Kreuzberg. The driver was under the influence of drugs, fireworks were found in the car, and police said no injured people were known.",
+    "category": "assault",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T22:15:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sonnenallee / Hermannplatz, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4862857,
+      "lng": 13.4245531,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin Einsatz",
+        "type": "official",
+        "url": "https://x.com/PolizeiBerlin_E/status/2138751488717468019",
+        "has_video": true,
+        "posted_at": "2026-12-31T22:37:45+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:09:00+01:00"
+      },
+      {
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:50:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:05:00+01:00"
+      },
+      {
+        "name": "WELT (dpa)",
+        "type": "media",
+        "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html",
+        "has_video": false
+      }
+    ]
+  },
+  {
+    "id": "nye26-003",
+    "title": "Balcony fire on a high-rise in Kreuzberg",
+    "summary": "A balcony on the 10th floor of a high-rise residential building on Lindenstraße in Kreuzberg was fully ablaze at about 22:30. The fire brigade stopped it spreading to the apartment; smoke spread into the apartment and stairwell. Nobody was injured; 38 firefighters were deployed.",
+    "category": "fire",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T22:30:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Lindenstraße, Kreuzberg",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.5042341,
+      "lng": 13.3960386,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Berliner Feuerwehr",
+        "type": "official",
+        "url": "https://www.berliner-feuerwehr.de/aktuelles/einsaetze/brandbekaempfung-in-kreuzberg-5-5622/",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:38:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:11:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-005",
+    "title": "Celebrants on Sonnenallee shot at with firecrackers, eight arrested",
+    "summary": "After firecracker attacks on celebrants on Sonnenallee in Neukölln, police arrested eight men. Nearby officers were also targets of the horizontally fired fireworks. The situation calmed down quickly after the arrests.",
+    "category": "pyro_attack_on_emergency_services",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T22:30:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sonnenallee (pyrotechnics ban zone), Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4863828,
+      "lng": 13.4296259,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 8
+    },
+    "sources": [
+      {
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:45:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:46:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:09:00+01:00"
+      },
+      {
+        "name": "WELT (dpa)",
+        "type": "media",
+        "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html",
+        "has_video": false
+      }
+    ]
+  },
+  {
+    "id": "nye26-019",
+    "title": "Balcony fire on Sonnenallee (unconfirmed)",
+    "summary": "An X user posted videos of flames coming from a first-floor balcony at Sonnenallee 21 in Neukölln and said the clip was circulating on TikTok. Unconfirmed: no official source or established news outlet reported this fire. Other X accounts posted videos of a balcony or house fire on Sonnenallee the same evening, attached here as possibly the same fire.",
+    "category": "fire",
+    "severity": 2,
+    "status": "unconfirmed",
+    "time": "2026-12-31T22:45:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sonnenallee 21, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4870032,
+      "lng": 13.4281712,
+      "precision": "exact"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "X user video",
+        "type": "social",
+        "url": "https://x.com/AldousHuxIey/status/2138753335759093796",
+        "has_video": true,
+        "posted_at": "2026-12-31T22:45:06+01:00"
+      },
+      {
+        "name": "Junge Freiheit on X (video)",
+        "type": "social",
+        "url": "https://x.com/jungefreiheit/status/2138740881981055161",
+        "has_video": true,
+        "posted_at": "2026-12-31T21:55:36+01:00"
+      },
+      {
+        "name": "X user video",
+        "type": "social",
+        "url": "https://x.com/RadioGenoa/status/2138782035179139206",
+        "has_video": true,
+        "posted_at": "2027-01-01T00:39:08+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-008",
+    "title": "Fireworks fired at police from demonstration on Frankfurter Allee",
+    "summary": "The demonstration from Friedrichshain towards Lichtenberg had to be stopped several times on Frankfurter Allee because fireworks were fired at police officers from within the march. Later there were clashes in which officers pulled banners away and several participants fell to the ground; police said one man was arrested after an attack on officers.",
+    "category": "pyro_attack_on_emergency_services",
+    "severity": 4,
+    "status": "confirmed",
+    "time": "2026-12-31T22:50:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Frankfurter Allee, Friedrichshain",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.5136227,
+      "lng": 13.4754364,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 1
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin Einsatz",
+        "type": "official",
+        "url": "https://x.com/PolizeiBerlin_E/status/2138767575324459154",
+        "has_video": true,
+        "posted_at": "2026-12-31T23:41:40+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": true,
+        "posted_at": "2026-12-31T22:51:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:14:00+01:00"
+      },
+      {
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:33:00+01:00"
+      },
+      {
+        "name": "WELT (dpa)",
+        "type": "media",
+        "url": "https://www.welt.de/regionales/berlin/article6b36e16aa11b8fcd31850b7d/berlin-feiert-ins-neue-jahr-2027.html",
+        "has_video": false
+      },
+      {
+        "name": "Berliner Zeitung reporter on X",
+        "type": "media",
+        "url": "https://x.com/janahermann_/status/2138760597747446022",
+        "has_video": true,
+        "posted_at": "2026-12-31T23:13:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-011",
+    "title": "Cars shot at with fireworks around Alexanderplatz",
+    "summary": "A Berliner Zeitung reporter near Alexanderplatz reported that cars were occasionally being shot at with fireworks, while the area inside the ban zone remained comparatively quiet.",
+    "category": "property_damage",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2026-12-31T22:59:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Around Alexanderplatz, Mitte",
+      "district": "Mitte",
+      "lat": 52.5219814,
+      "lng": 13.4136358,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:59:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-009",
+    "title": "Blank-firing gun fired from a balcony on Ramlerstraße",
+    "summary": "On Ramlerstraße in Gesundbrunnen, a person fired a blank-firing (PTB) gun from the balcony of their apartment. Officers located the apartment and seized the gun along with ammunition, magazines and launchers.",
+    "category": "other",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2026-12-31T23:00:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Ramlerstraße, Gesundbrunnen",
+      "district": "Mitte",
+      "lat": 52.5472967,
+      "lng": 13.3922174,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin Einsatz",
+        "type": "official",
+        "url": "https://x.com/PolizeiBerlin_E/status/2138763795413528947",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:26:39+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:43:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:48:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-010",
+    "title": "Person handling a blank-firing gun on Brunnenstraße",
+    "summary": "On Brunnenstraße in Mitte, a person handled a blank-firing (PTB) gun inside their apartment and on the street. Officers located the person and seized the gun along with ammunition, magazines and launchers.",
+    "category": "other",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2026-12-31T23:00:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Brunnenstraße, Mitte",
+      "district": "Mitte",
+      "lat": 52.5324018,
+      "lng": 13.3990115,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin Einsatz",
+        "type": "official",
+        "url": "https://x.com/PolizeiBerlin_E/status/2138763795413528947",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:26:39+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:43:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:48:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-014",
+    "title": "Cellar fire on Landsberger Allee, stairwells filled with smoke",
+    "summary": "Before midnight the fire brigade was called to a cellar fire on Landsberger Allee in Lichtenberg. Three stairwells filled with smoke and some smoke entered apartments. Four people were checked by rescue crews; apparently nobody was injured.",
+    "category": "fire",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2026-12-31T23:30:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Landsberger Allee, Lichtenberg",
+      "district": "Lichtenberg",
+      "lat": 52.5340778,
+      "lng": 13.492516,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:11:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-012",
+    "title": "Balcony fire spreads to apartment in Schöneberg",
+    "summary": "Shortly before midnight, a balcony at Potsdamer Straße corner Pallasstraße in Schöneberg caught fire, and the fire spread to the apartment on the 3rd floor. It was later brought under control.",
+    "category": "fire",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T23:45:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Potsdamer Straße / Pallasstraße, Schöneberg",
+      "district": "Tempelhof-Schöneberg",
+      "lat": 52.4959092,
+      "lng": 13.3611366,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": true,
+        "posted_at": "2026-12-31T23:11:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-013",
+    "title": "Apartment on Böhmische Straße burns out after explosions, toddler rescued by ladder",
+    "summary": "Shortly before midnight, an apartment in a building on Böhmische Straße in Neukölln caught fire, and one person was initially reported rescued by turntable ladder. Later the fire brigade said the apartment had burned out completely: four people, including a toddler, were rescued by turntable ladder and nine were brought to safety in total. Heavy smoke hampered the operation, and it was initially unclear whether those rescued were injured. A reporter at the scene described several explosions in the apartment, with debris and roller shutters thrown to the opposite side of the street, and said criminal police (Kripo) had arrived.",
+    "category": "fire",
+    "severity": 4,
+    "status": "confirmed",
+    "time": "2026-12-31T23:45:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Böhmische Straße, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4741103,
+      "lng": 13.4493418,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:11:00+01:00"
+      },
+      {
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T01:33:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2027-01-01T01:42:00+01:00"
+      },
+      {
+        "name": "WELT (dpa)",
+        "type": "media",
+        "url": "https://www.welt.de/regionales/berlin/article6b36f4dea11b8fcd31850c33/wohnung-in-neukoelln-brennt-auch-kleinkind-gerettet.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T01:35:00+01:00"
+      },
+      {
+        "name": "Reporter Axel Lier on X",
+        "type": "media",
+        "url": "https://x.com/Reporter_Flash/status/2138799266847994121",
+        "has_video": true,
+        "posted_at": "2027-01-01T01:47:36+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-015",
+    "title": "Car drives onto Adlershof market square and hits two people",
+    "summary": "Shortly after midnight, a car left Dörpfeldstraße at relatively high speed and drove onto the market square in Adlershof, hitting a man and a woman, who were taken to hospitals. Police said the driver may have lost control; the driver was also injured and was arrested at the scene. Police treated it as an accident.",
+    "category": "injury",
+    "severity": 4,
+    "status": "confirmed",
+    "time": "2027-01-01T00:15:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Marktplatz an der Dörpfeldstraße, Adlershof",
+      "district": "Treptow-Köpenick",
+      "lat": 52.4382318,
+      "lng": 13.5488085,
+      "precision": "exact"
+    },
+    "casualties": {
+      "injured": 3,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 1
+    },
+    "sources": [
+      {
+        "name": "Polizei Berlin Einsatz",
+        "type": "official",
+        "url": "https://x.com/PolizeiBerlin_E/status/2138785380920873427",
+        "has_video": true,
+        "posted_at": "2027-01-01T00:52:26+01:00"
+      },
+      {
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T00:52:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2027-01-01T01:03:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false
+      }
+    ]
+  },
+  {
+    "id": "nye26-016",
+    "title": "Former supermarket in Tempelhof fully ablaze",
+    "summary": "A former supermarket building on Manteuffelstraße in Tempelhof, now used to store old vehicles, caught fire after midnight; the fire brigade was alerted at about 00:20. Around 60 firefighters fought the fire and stopped it spreading to neighbouring buildings. A neighbouring residential building was evacuated because of heavy smoke. No injuries were known.",
+    "category": "fire",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2027-01-01T00:20:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Manteuffelstraße, Tempelhof",
+      "district": "Tempelhof-Schöneberg",
+      "lat": 52.456359,
+      "lng": 13.3757519,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T01:24:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2027-01-01T01:27:00+01:00"
+      },
+      {
+        "name": "Tagesspiegel Liveblog",
+        "type": "media",
+        "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-2026-in-berlin-ehemaliger-netto-in-tempelhof-steht-im-vollbrand--auto-fahrt-auf-marktplatz-adlershof-zwei-menschen-an-16459350.html",
+        "has_video": false
+      }
+    ]
+  },
+  {
+    "id": "nye26-017",
+    "title": "Riot-like disturbances and arrests around Brunnenstraße",
+    "summary": "An rbb reporter observed several arrests during riot-like disturbances (\"Ausschreitungen\") around Brunnenstraße in Mitte, with a large police presence. Details of what happened were not reported.",
+    "category": "arrest",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2027-01-01T00:48:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Brunnenstraße, Mitte",
+      "district": "Mitte",
+      "lat": 52.5324018,
+      "lng": 13.3990115,
+      "precision": "street"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "rbb24 Silvester-Ticker",
+        "type": "media",
+        "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+        "has_video": false,
+        "posted_at": "2027-01-01T00:48:00+01:00"
+      },
+      {
+        "name": "Berliner Zeitung Silvester-Liveticker",
+        "type": "media",
+        "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669",
+        "has_video": false,
+        "posted_at": "2027-01-01T00:48:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "nye26-020",
+    "title": "Speed camera blown up in Kreuzberg (unconfirmed)",
+    "summary": "An X video account posted a clip captioned \"Berlin Kreuzberg: Blitzer wird in die Luft gejagt\" (a speed camera is blown up), at 01:57. Unconfirmed: only this social post was found, with no street, no official or media report, and the clip's date could not be checked independently.",
+    "category": "property_damage",
+    "severity": 2,
+    "status": "unconfirmed",
+    "time": "2027-01-01T01:57:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Kreuzberg (no street given)",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.4976443,
+      "lng": 13.411914,
+      "precision": "district"
+    },
+    "casualties": {
+      "injured": 0,
+      "officers_injured": 0,
+      "deaths": 0,
+      "arrests": 0
+    },
+    "sources": [
+      {
+        "name": "X video account",
+        "type": "social",
+        "url": "https://x.com/NewsFokus/status/2138801844193259580",
+        "has_video": true,
+        "posted_at": "2027-01-01T01:57:51+01:00"
+      }
+    ]
+  }
+]

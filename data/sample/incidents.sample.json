@@ -1,0 +1,462 @@
+[
+  {
+    "id": "sample-001",
+    "title": "Sample: shopfront fire after fireworks",
+    "summary": "SAMPLE RECORD. A small fire was reported at a closed shopfront. This entry exists only to exercise the fire-brigade layer.",
+    "category": "fire",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T19:20:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sample location, Müllerstraße, Mitte",
+      "district": "Mitte",
+      "lat": 52.5486,
+      "lng": 13.3661,
+      "precision": "street"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample Berliner Feuerwehr",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/fire-muellerstrasse",
+        "has_video": false,
+        "posted_at": "2026-12-31T19:41:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-002",
+    "title": "Sample: container fire in a courtyard",
+    "summary": "SAMPLE RECORD. Firefighters attended a courtyard container fire. No injuries are listed on this sample entry.",
+    "category": "fire",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2026-12-31T20:05:00+01:00",
+    "time_precision": "exact",
+    "location": {
+      "label": "Sample location, Turmstraße, Mitte",
+      "district": "Mitte",
+      "lat": 52.5264,
+      "lng": 13.3418,
+      "precision": "exact"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample Berliner Feuerwehr",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/fire-turmstrasse",
+        "has_video": false,
+        "posted_at": "2026-12-31T20:22:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-003",
+    "title": "Sample: unconfirmed report of a street fire",
+    "summary": "SAMPLE RECORD. A social post described a small street fire. No official or news source is attached, so the point stays on the grey layer.",
+    "category": "fire",
+    "severity": 2,
+    "status": "unconfirmed",
+    "time": "2026-12-31T21:10:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sample location, Pankow district",
+      "district": "Pankow",
+      "lat": 52.5694,
+      "lng": 13.4112,
+      "precision": "district"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample social post",
+        "type": "social",
+        "url": "https://example.com/sample/nye26/social-pankow-fire",
+        "has_video": true,
+        "posted_at": "2026-12-31T21:18:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-004",
+    "title": "Sample: rockets fired toward a police vehicle",
+    "summary": "SAMPLE RECORD. Police reported fireworks directed at a patrol vehicle. One officer is listed as injured on this sample entry.",
+    "category": "pyro_attack_on_emergency_services",
+    "severity": 4,
+    "status": "confirmed",
+    "time": "2026-12-31T22:15:00+01:00",
+    "time_precision": "exact",
+    "location": {
+      "label": "Sample location, Sonnenallee, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4792,
+      "lng": 13.4378,
+      "precision": "street"
+    },
+    "casualties": { "injured": 0, "officers_injured": 1, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample Polizei Berlin",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/police-sonnenallee",
+        "has_video": false,
+        "posted_at": "2026-12-31T22:48:00+01:00"
+      },
+      {
+        "name": "Sample social video",
+        "type": "social",
+        "url": "https://example.com/sample/nye26/social-sonnenallee-video",
+        "has_video": true,
+        "posted_at": "2026-12-31T22:21:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-005",
+    "title": "Sample: vehicle fire near a junction",
+    "summary": "SAMPLE RECORD. A parked vehicle burned at a junction. The fire brigade sample source is the confirming report.",
+    "category": "vehicle_fire",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T22:40:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sample location, Hermannstraße, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4731,
+      "lng": 13.4284,
+      "precision": "street"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample Berliner Feuerwehr",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/vehicle-hermannstrasse",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:02:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-006",
+    "title": "Sample: unconfirmed crowd disturbance",
+    "summary": "SAMPLE RECORD. A social post described a disturbance with a street and time. It remains unconfirmed.",
+    "category": "other",
+    "severity": 2,
+    "status": "unconfirmed",
+    "time": "2026-12-31T23:05:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sample location, Karl-Marx-Straße, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4815,
+      "lng": 13.4342,
+      "precision": "street"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample social post",
+        "type": "social",
+        "url": "https://example.com/sample/nye26/social-karl-marx",
+        "has_video": false,
+        "posted_at": "2026-12-31T23:11:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-007",
+    "title": "Sample: injury treated near a square",
+    "summary": "SAMPLE RECORD. Emergency services treated one injured person. The sample news source confirms the report.",
+    "category": "injury",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T23:35:00+01:00",
+    "time_precision": "exact",
+    "location": {
+      "label": "Sample location, Kottbusser Tor, Friedrichshain-Kreuzberg",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.4991,
+      "lng": 13.4181,
+      "precision": "exact"
+    },
+    "casualties": { "injured": 1, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample rbb24",
+        "type": "media",
+        "url": "https://example.com/sample/nye26/media-kottbusser-tor",
+        "has_video": false,
+        "posted_at": "2027-01-01T00:14:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-008",
+    "title": "Sample: assault reported on a side street",
+    "summary": "SAMPLE RECORD. Police reported an assault and one arrest. Wording on this sample entry stays neutral.",
+    "category": "assault",
+    "severity": 3,
+    "status": "confirmed",
+    "time": "2026-12-31T23:50:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sample location, Oranienstraße, Friedrichshain-Kreuzberg",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.5022,
+      "lng": 13.4216,
+      "precision": "street"
+    },
+    "casualties": { "injured": 1, "officers_injured": 0, "deaths": 0, "arrests": 1 },
+    "sources": [
+      {
+        "name": "Sample Polizei Berlin",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/police-oranienstrasse",
+        "has_video": false,
+        "posted_at": "2027-01-01T00:26:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-009",
+    "title": "Sample: rockets fired at firefighters",
+    "summary": "SAMPLE RECORD. The fire brigade reported fireworks directed at a crew. A matching social video is attached as an extra source.",
+    "category": "pyro_attack_on_emergency_services",
+    "severity": 5,
+    "status": "confirmed",
+    "time": "2027-01-01T00:10:00+01:00",
+    "time_precision": "exact",
+    "location": {
+      "label": "Sample location, Hermannplatz, Neukölln",
+      "district": "Neukölln",
+      "lat": 52.4867,
+      "lng": 13.4246,
+      "precision": "exact"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 1 },
+    "sources": [
+      {
+        "name": "Sample Berliner Feuerwehr",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/fire-hermannplatz",
+        "has_video": false,
+        "posted_at": "2027-01-01T00:38:00+01:00"
+      },
+      {
+        "name": "Sample Polizei Berlin",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/police-hermannplatz",
+        "has_video": false,
+        "posted_at": "2027-01-01T00:44:00+01:00"
+      },
+      {
+        "name": "Sample social video",
+        "type": "social",
+        "url": "https://example.com/sample/nye26/social-hermannplatz-video",
+        "has_video": true,
+        "posted_at": "2027-01-01T00:12:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-010",
+    "title": "Sample: arrests after midnight checks",
+    "summary": "SAMPLE RECORD. Police reported arrests in the district. The location is district-level only.",
+    "category": "arrest",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2027-01-01T00:25:00+01:00",
+    "time_precision": "night",
+    "location": {
+      "label": "Sample location, Tempelhof-Schöneberg district",
+      "district": "Tempelhof-Schöneberg",
+      "lat": 52.4675,
+      "lng": 13.3854,
+      "precision": "district"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 3 },
+    "sources": [
+      {
+        "name": "Sample Polizei Berlin",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/police-tempelhof-arrests",
+        "has_video": false,
+        "posted_at": "2027-01-01T01:10:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-011",
+    "title": "Sample: unconfirmed vehicle fire",
+    "summary": "SAMPLE RECORD. A social post placed a vehicle fire on a named street. No official or news confirmation is attached.",
+    "category": "vehicle_fire",
+    "severity": 3,
+    "status": "unconfirmed",
+    "time": "2027-01-01T00:40:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sample location, Frankfurter Allee, Friedrichshain-Kreuzberg",
+      "district": "Friedrichshain-Kreuzberg",
+      "lat": 52.5146,
+      "lng": 13.4742,
+      "precision": "street"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample social post",
+        "type": "social",
+        "url": "https://example.com/sample/nye26/social-frankfurter-allee",
+        "has_video": true,
+        "posted_at": "2027-01-01T00:46:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-012",
+    "title": "Sample: damaged bus shelter",
+    "summary": "SAMPLE RECORD. A news sample reports property damage to a bus shelter. No injuries are listed.",
+    "category": "property_damage",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2027-01-01T01:05:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sample location, Wilmersdorfer Straße, Charlottenburg-Wilmersdorf",
+      "district": "Charlottenburg-Wilmersdorf",
+      "lat": 52.5068,
+      "lng": 13.3064,
+      "precision": "street"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample Tagesspiegel",
+        "type": "media",
+        "url": "https://example.com/sample/nye26/media-wilmersdorfer",
+        "has_video": false,
+        "posted_at": "2027-01-01T07:40:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-013",
+    "title": "Sample: unconfirmed injury report",
+    "summary": "SAMPLE RECORD. A social post described an injury with a district and approximate time. It stays on the grey layer.",
+    "category": "injury",
+    "severity": 2,
+    "status": "unconfirmed",
+    "time": "2027-01-01T01:20:00+01:00",
+    "time_precision": "approx",
+    "location": {
+      "label": "Sample location, Lichtenberg district",
+      "district": "Lichtenberg",
+      "lat": 52.5148,
+      "lng": 13.4992,
+      "precision": "district"
+    },
+    "casualties": { "injured": 1, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample social post",
+        "type": "social",
+        "url": "https://example.com/sample/nye26/social-lichtenberg-injury",
+        "has_video": false,
+        "posted_at": "2027-01-01T01:28:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-014",
+    "title": "Sample: residential fire after midnight",
+    "summary": "SAMPLE RECORD. Firefighters attended a residential fire. Two people are listed as injured on this sample entry.",
+    "category": "fire",
+    "severity": 4,
+    "status": "confirmed",
+    "time": "2027-01-01T01:45:00+01:00",
+    "time_precision": "exact",
+    "location": {
+      "label": "Sample location, Residenzstraße, Reinickendorf",
+      "district": "Reinickendorf",
+      "lat": 52.5712,
+      "lng": 13.3548,
+      "precision": "exact"
+    },
+    "casualties": { "injured": 2, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample Berliner Feuerwehr",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/fire-residenzstrasse",
+        "has_video": false,
+        "posted_at": "2027-01-01T02:06:00+01:00"
+      },
+      {
+        "name": "Sample Berliner Zeitung",
+        "type": "media",
+        "url": "https://example.com/sample/nye26/media-residenzstrasse",
+        "has_video": false,
+        "posted_at": "2027-01-01T08:15:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-015",
+    "title": "Sample: late vehicle fire in the west",
+    "summary": "SAMPLE RECORD. The fire brigade reported a vehicle fire in the early morning. This sample point uses an exact location.",
+    "category": "vehicle_fire",
+    "severity": 2,
+    "status": "confirmed",
+    "time": "2027-01-01T03:10:00+01:00",
+    "time_precision": "exact",
+    "location": {
+      "label": "Sample location, Klosterstraße, Spandau",
+      "district": "Spandau",
+      "lat": 52.5381,
+      "lng": 13.2046,
+      "precision": "exact"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample Berliner Feuerwehr",
+        "type": "official",
+        "url": "https://example.com/sample/nye26/vehicle-spandau",
+        "has_video": false,
+        "posted_at": "2027-01-01T03:28:00+01:00"
+      }
+    ]
+  },
+  {
+    "id": "sample-016",
+    "title": "Sample: unconfirmed property damage",
+    "summary": "SAMPLE RECORD. A social post described broken glass at a district-level location. It remains unconfirmed.",
+    "category": "property_damage",
+    "severity": 1,
+    "status": "unconfirmed",
+    "time": "2027-01-01T04:05:00+01:00",
+    "time_precision": "night",
+    "location": {
+      "label": "Sample location, Marzahn-Hellersdorf district",
+      "district": "Marzahn-Hellersdorf",
+      "lat": 52.5412,
+      "lng": 13.5644,
+      "precision": "district"
+    },
+    "casualties": { "injured": 0, "officers_injured": 0, "deaths": 0, "arrests": 0 },
+    "sources": [
+      {
+        "name": "Sample social post",
+        "type": "social",
+        "url": "https://example.com/sample/nye26/social-marzahn-damage",
+        "has_video": false,
+        "posted_at": "2027-01-01T04:22:00+01:00"
+      }
+    ]
+  }
+]
