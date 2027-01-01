@@ -21,6 +21,7 @@
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.node.json",
     "test": "vitest run",
     "validate": "npm run validate:data",
+    "check:layout": "node scripts/check-rail-layout.mjs",
     "validate:data": "tsx scripts/validate-data.ts",
     "format": "prettier --write ."
   },

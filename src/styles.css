@@ -155,14 +155,31 @@ a:hover {
   padding: 10px 10px 12px;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #2c3b45 transparent;
+}
+.rail::-webkit-scrollbar {
+  width: 8px;
+}
+.rail::-webkit-scrollbar-track {
+  background: transparent;
+}
+.rail::-webkit-scrollbar-thumb {
+  background: #2c3b45;
+  border: 2px solid var(--panel);
+  border-radius: 8px;
+}
+.rail::-webkit-scrollbar-thumb:hover {
+  background: #3d5160;
 }
 .rail section {
   margin-bottom: 8px;
 }
 .rail-figures {
-  min-height: 168px;
-  flex: 1;
   display: flex;
   flex-direction: column;
   margin-bottom: 8px;
@@ -180,9 +197,7 @@ a:hover {
   color: #f0d7a2;
 }
 .rail .totals {
-  min-height: 0;
-  flex: 1;
-  overflow: auto;
+  overflow: visible;
 }
 .rail-foot {
   margin-top: auto;
